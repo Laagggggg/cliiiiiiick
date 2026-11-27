@@ -1,0 +1,30 @@
+ 1 The Thing                    1982  81.7 P1=68.38% T10=100.0% CI=   1-3 sch=67 sd=0.14
+ 2 Alien                        1979  79.4 P1=15.24% T10=100.0% CI=   1-4 sch=64 sd=0.12
+ 3 Jaws                         1975  78.9 P1=15.13% T10= 99.9% CI=   1-5 sch=65 sd=0.12
+ 4 The Innocents                1961  74.5 P1= 1.14% T10= 99.5% CI=   2-8 sch=63 sd=0.11
+ 5 Psycho                       1960  72.2 P1=  0.0% T10= 94.7% CI=  4-11 sch=62 sd=0.16
+ 6 The Wailing                  2016  71.4 P1= 0.05% T10= 84.0% CI=  4-14 sch=64 sd=0.3
+ 7 The Vanishing (Spoorloos)    1988  70.7 P1= 0.02% T10= 81.8% CI=  4-14 sch=61 sd=0.16
+ 8 Hereditary                   2018  68.8 P1= 0.02% T10= 63.1% CI=  5-15 sch=56 sd=0.21
+ 9 Rosemary's Baby              1968  67.9 P1=  0.0% T10= 44.0% CI=  7-15 sch=55 sd=0.07
+10 The Silence of the Lambs     1991  67.7 P1= 0.02% T10= 46.0% CI=  5-17 sch=57 sd=0.29
+11 The Shining                  1980  67.5 P1=  0.0% T10= 41.1% CI=  5-17 sch=54 sd=0.25
+12 The Exorcist                 1973  67.2 P1=  0.0% T10= 34.2% CI=  6-16 sch=53 sd=0.16
+13 Cure                         1997  67.1 P1=  0.0% T10= 35.7% CI=  7-16 sch=53 sd=0.19
+14 Se7en                        1995  66.7 P1=  0.0% T10= 35.2% CI=  7-17 sch=54 sd=0.23
+15 Don't Look Now               1973  66.6 P1=  0.0% T10= 28.3% CI=  7-17 sch=53 sd=0.1
+16 The Descent (UK cut)         2005  63.6 P1=  0.0% T10=  8.1% CI= 10-18 sch=49 sd=0.16
+17 The Texas Chain Saw Massacre 1974  61.1 P1=  0.0% T10=  4.0% CI= 11-23 sch=50 sd=0.12
+18 Les Diaboliques              1955  58.8 P1=  0.0% T10=  0.3% CI= 15-24 sch=48 sd=0.18
+19 Invasion of the Body Snatche 1978  57.2 P1=  0.0% T10=  0.0% CI= 18-24 sch=48 sd=0.06
+20 Get Out                      2017  56.5 P1=  0.0% T10=  0.0% CI= 16-30 sch=38 sd=0.17
+21 Ringu                        1998  55.5 P1=  0.0% T10=  0.0% CI= 18-28 sch=43 sd=0.18
+22 Under the Shadow             2016  55.2 P1=  0.0% T10=  0.0% CI= 18-29 sch=35 sd=0.19
+23 Halloween                    1978  55.0 P1=  0.0% T10=  0.0% CI= 18-31 sch=47 sd=0.11
+24 The Orphanage                2007  53.3 P1=  0.0% T10=  0.0% CI= 20-30 sch=36 sd=0.08
+25 Misery                       1990  52.8 P1=  0.0% T10=  0.0% CI= 20-32 sch=40 sd=0.1
+26 The Others                   2001  52.8 P1=  0.0% T10=  0.0% CI= 19-34 sch=38 sd=0.17
+27 Audition                     1999  51.7 P1=  0.0% T10=  0.0% CI= 20-38 sch=39 sd=0.24
+28 REC                          2007  51.5 P1=  0.0% T10=  0.0% CI= 21-35 sch=34 sd=0.07
+29 Repulsion                    1965  50.0 P1=  0.0% T10=  0.0% CI= 22-37 sch=32 sd=0.15
+30 Green Room                   2015  50.0 P1=  0.0% T10=  0.0% CI= 24-35 sch=32 sd=0.14

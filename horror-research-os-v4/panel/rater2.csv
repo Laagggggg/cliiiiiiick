@@ -1,0 +1,69 @@
+id,title,S,F,N,C,A,D,O,P,H,T,confidence,note
+1,Psycho,9.5,7.5,9.0,7.5,8.5,9.0,8.0,8.5,7.0,9.0,3,psychiatrist explanation scene deflates the ending
+54,Get Out,7.5,5.5,9.0,8.0,6.5,7.5,8.5,7.5,6.0,7.0,3,final act resolves too neatly into genre mechanics
+18,Alien,10.0,8.5,8.0,7.5,10.0,9.0,7.5,9.5,9.0,9.0,3,crew beyond Ripley and Ash thinly sketched
+59,Saloum,5.5,4.0,6.0,6.0,6.0,4.5,6.5,4.5,6.0,7.0,2,abrupt tonal shift between heist and creature film
+65,The Substance,6.0,6.0,6.5,6.5,8.0,6.0,7.5,6.5,7.0,4.0,3,overextended climax hammers an already obvious thesis
+45,Kill List,6.5,7.5,6.0,7.5,6.0,6.0,7.5,6.5,6.0,6.0,3,cult turn under-set-up; final act feels arbitrary
+42,Martyrs,6.5,8.5,7.0,7.0,6.0,6.0,8.0,6.5,9.0,5.0,3,repetitive second-half torture stalls narrative momentum
+49,The Invitation,8.0,5.5,8.0,7.5,6.0,7.5,6.0,6.0,4.0,8.0,3,final lantern reveal overplays its hand
+41,Let the Right One In,6.0,6.0,8.5,9.5,8.0,7.5,8.5,8.5,7.0,4.0,3,adult townsfolk subplot underdeveloped
+31,The Others,8.0,7.0,9.0,8.0,8.0,7.5,6.5,7.5,8.0,6.0,3,middle stretch repetitive before the reveal
+63,When Evil Lurks,7.5,8.0,6.0,6.5,6.5,6.0,8.0,6.5,9.5,6.0,2,possession rules muddled; characters make baffling choices
+55,Hereditary,8.0,9.5,8.0,9.0,8.5,8.5,8.0,8.0,9.5,5.0,3,final cult exposition literalizes the dread
+2,Les Diaboliques,8.5,6.0,8.5,7.5,7.0,7.5,6.5,7.5,5.0,9.0,3,investigator coda tidies too much
+43,Lake Mungo,5.5,7.5,8.5,8.5,5.0,7.5,8.5,8.0,7.0,4.0,3,documentary format limits visceral tension
+30,The Sixth Sense,6.5,6.0,9.5,8.5,6.5,7.5,6.0,6.0,6.5,5.0,3,twist-dependent; sentimentality softens the fear
+44,I Saw the Devil,8.0,7.0,6.5,7.0,8.0,6.0,6.0,6.0,5.5,9.0,3,catch-and-release structure grows repetitive and contrived
+5,Onibaba,6.0,7.0,7.5,7.5,8.0,7.5,7.5,6.5,6.0,4.0,2,mask payoff arrives late in a slow narrative
+23,Misery,8.5,7.0,8.5,8.5,6.0,7.5,6.0,7.5,6.0,9.0,3,sheriff subplot is perfunctory
+26,Cure,6.5,8.5,8.5,7.0,8.0,9.0,9.5,8.5,7.5,7.0,3,procedural opacity can feel cold and distancing
+14,Jaws,10.0,7.5,9.0,9.0,8.0,9.0,6.0,9.5,6.5,9.5,3,final shark effects and climax strain credulity
+17,Invasion of the Body Snatchers,8.0,8.0,7.5,7.5,8.0,7.5,7.5,8.0,7.0,8.0,3,middle pod-discovery stretch drags
+7,Night of the Living Dead,7.5,7.5,7.0,6.5,5.0,6.0,8.0,7.5,8.5,7.0,3,uneven performances; Barbara largely inert
+13,Black Christmas,7.5,7.5,7.0,7.0,6.5,7.0,6.5,6.5,8.5,7.0,3,police subplot meanders; unresolved ending feels slight
+11,The Wicker Man,6.0,6.0,9.0,7.0,6.0,6.0,8.5,8.0,5.0,6.0,3,musical interludes and uneven tone dilute tension
+61,Talk to Me,6.5,7.0,6.5,7.5,6.5,6.0,6.0,5.5,8.5,6.0,3,possession rules hazy; second act repeats beats
+20,Possession,5.5,8.0,6.0,8.0,8.0,6.0,9.5,7.5,7.0,4.0,2,espionage subplot incoherent; sustained hysteria exhausts
+8,Rosemary's Baby,8.0,8.0,9.0,8.5,7.0,8.5,8.0,8.0,7.5,7.0,3,final coven scene tips toward camp
+58,The Invisible Man,8.0,7.0,7.5,8.0,7.0,7.0,6.5,6.0,6.0,8.5,3,third act shifts into routine action thriller
+66,Weapons,7.5,7.0,8.0,7.0,7.0,7.0,7.5,6.5,7.5,7.0,2,chapter structure underserves some characters; comic finale undercuts dread
+16,Halloween,9.5,8.0,6.5,6.5,8.5,7.5,6.0,8.0,8.5,8.0,3,thin plotting and Loomis exposition
+21,The Thing,9.5,8.5,8.5,7.0,9.5,8.5,8.0,9.5,9.0,8.5,3,ensemble characters barely individuated
+27,Funny Games,7.5,8.0,7.0,6.5,6.0,7.5,7.5,6.0,6.0,7.0,3,rewind gimmick and lecturing tone feel smug
+32,Pulse (Kairo),5.5,9.5,6.0,6.0,8.0,7.0,8.5,8.0,9.0,3.0,2,two-strand plot meanders; mythology diffuse
+10,The Exorcist,8.0,9.5,8.0,8.5,8.5,8.5,7.5,8.5,9.5,5.0,3,Iraq prologue and procedural middle slow momentum
+36,Noroi: The Curse,6.0,8.0,8.0,5.5,4.5,6.0,8.0,6.5,8.5,5.0,2,cheap video effects and thin characters
+52,Train to Busan,8.5,5.5,7.0,8.5,7.0,7.0,4.5,6.5,6.5,9.5,3,cartoonish one-note human villain
+57,Impetigore,6.0,7.0,6.5,6.0,6.5,5.5,6.0,5.5,8.5,6.0,2,backstory flashback dump clutters the climax
+67,Bring Her Back,6.5,8.0,7.0,8.0,6.5,6.0,6.0,6.0,8.5,5.0,2,ritual logic underexplained; some beats gratuitous
+64,Longlegs,6.0,7.5,5.5,6.0,8.0,6.0,6.0,5.5,7.5,6.0,3,final act exposition collapses the mystery into contrivance
+60,Barbarian,7.5,7.0,7.0,6.5,6.0,6.0,7.5,5.5,8.0,7.0,3,final act loses tension; creature slides toward silly
+39,REC,8.0,8.5,6.5,5.5,7.0,7.5,6.0,6.5,9.5,8.0,3,thin characters; penthouse lore rushed
+51,The Wailing,8.0,8.5,8.5,8.0,8.5,7.5,8.5,8.5,8.5,7.0,3,long runtime with jarring first-act tonal swings
+4,Eyes Without a Face,5.5,7.0,7.0,7.0,8.0,7.5,8.0,7.5,6.5,5.0,2,police investigation thread is perfunctory
+6,Repulsion,6.5,8.0,7.0,7.5,8.0,8.5,8.0,7.5,7.0,4.0,3,slow first act; secondary characters schematic
+9,Don't Look Now,6.5,8.0,9.0,9.0,9.5,8.5,8.5,8.5,6.0,6.0,3,final reveal can read abrupt
+33,A Tale of Two Sisters,6.0,7.5,6.5,8.0,8.5,7.0,6.5,6.5,8.0,4.0,2,layered twists become confusing rather than ambiguous
+15,Suspiria,6.0,7.5,4.5,4.5,10.0,7.0,7.5,8.0,9.0,4.0,3,plot nearly nonexistent; wooden dubbed performances
+29,Audition,6.5,8.5,8.0,7.0,6.5,7.5,8.0,8.0,7.0,5.0,3,slow romance build; climax reality-shifts muddy payoff
+25,Se7en,8.5,7.5,9.0,8.5,8.0,7.5,7.5,8.0,5.0,9.0,3,John Doe's plan relies on implausible foreknowledge
+53,Under the Shadow,7.5,7.5,8.0,8.5,6.5,7.5,8.0,6.5,8.0,5.0,2,djinn scares grow familiar in final act
+12,The Texas Chain Saw Massacre,8.5,10.0,6.0,5.0,8.0,7.5,8.0,8.0,10.0,8.0,3,victims thinly drawn; first half aimless
+56,Tumbbad,6.5,6.0,7.5,6.5,8.0,7.0,8.0,6.5,7.0,5.0,2,time jumps compress character arcs
+48,Green Room,8.0,7.0,8.0,7.0,7.0,7.5,5.5,6.5,5.0,9.0,3,thin protagonists; theme largely absent
+62,Speak No Evil,7.5,8.0,6.5,7.0,6.5,7.0,7.5,6.5,6.5,6.0,3,victims' passivity strains plausibility in finale
+35,The Descent (UK cut),8.5,8.5,8.0,8.0,8.0,7.5,6.5,8.0,9.0,8.5,3,characters beyond Sarah and Juno blur
+34,Memories of Murder,7.5,6.0,9.0,9.0,8.5,9.0,8.5,9.5,3.0,8.5,3,early broad comedy may jar
+47,It Follows,8.0,8.0,6.5,7.0,8.0,7.5,8.0,7.5,8.5,6.0,3,pool climax plan is illogical
+3,The Innocents,7.5,8.0,9.5,8.5,9.5,9.0,8.0,8.5,7.5,5.0,3,stately pace in early stretches
+38,The Orphanage,7.5,7.0,8.5,9.0,7.0,7.5,6.0,7.5,7.5,6.0,3,medium sequence cliched; some convenient clues
+37,The Host,7.5,5.0,7.0,8.5,7.0,7.0,7.5,7.5,4.5,8.0,3,slapstick undercuts tension; middle meanders
+28,Ringu,7.5,8.5,8.0,6.5,6.5,7.5,8.0,8.0,9.0,7.0,3,procedural investigation; flat characters
+40,The Chaser,9.5,7.0,7.5,7.5,7.0,7.5,5.5,7.5,3.5,9.5,3,police incompetence overused as plot device
+68,Sinners,6.5,5.5,7.0,8.5,8.0,6.0,8.0,6.5,6.0,5.0,2,overstuffed; vampire siege arrives late and resolves conventionally
+50,The Witch,6.0,8.0,8.5,8.5,8.5,7.5,8.5,8.0,8.0,3.0,3,archaic dialogue and slow pace limit tension
+24,The Silence of the Lambs,9.5,7.0,9.5,9.5,8.0,8.5,7.5,9.5,4.0,10.0,3,Lecter escape strains plausibility
+22,The Vanishing (Spoorloos),7.5,8.0,9.5,8.5,6.0,7.5,8.5,8.5,4.0,8.0,3,flat visuals; Saskia underdrawn before vanishing
+46,The Babadook,6.5,7.5,8.0,9.0,7.0,7.5,8.0,7.5,8.0,4.0,3,domesticated monster ending divides; Samuel grating
+19,The Shining,8.0,8.5,7.0,7.5,10.0,9.0,8.0,9.5,9.0,6.0,3,Jack's descent lacks arc; Wendy underwritten

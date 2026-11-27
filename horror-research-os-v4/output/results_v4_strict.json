@@ -1,0 +1,2114 @@
+{
+ "raters": 5,
+ "kendall_W_totals": 0.924,
+ "icc2k": {
+  "S": 0.976,
+  "F": 0.978,
+  "N": 0.986,
+  "C": 0.987,
+  "A": 0.972,
+  "D": 0.964,
+  "O": 0.959,
+  "P": 0.974
+ },
+ "ceiling": {
+  "pct_10": 1.5,
+  "pct_ge9": 13.5,
+  "mean": 7.48,
+  "n_cells": 2720,
+  "v2_pct_10": 45.3,
+  "v2_pct_ge9": 86.0
+ },
+ "domain_corr": {
+  "N-C": 0.66,
+  "N-D": 0.64,
+  "D-P": 0.81
+ },
+ "gate_mode": "strict",
+ "eligibility_sensitivity_top3": {
+  "4.5": [
+   "The Thing",
+   "Alien",
+   "Jaws"
+  ],
+  "5.0": [
+   "The Thing",
+   "Alien",
+   "Jaws"
+  ],
+  "5.5": [
+   "The Thing",
+   "Alien",
+   "Jaws"
+  ],
+  "6.0": [
+   "The Thing",
+   "Alien",
+   "Jaws"
+  ],
+  "6.5": [
+   "The Thing",
+   "Alien",
+   "Psycho"
+  ]
+ },
+ "main": [
+  {
+   "rank": 1,
+   "id": 21,
+   "title": "The Thing",
+   "year": 1982,
+   "country": "US",
+   "score": 81.7,
+   "panel_only": 83.1,
+   "p_first": 69.27,
+   "p_top3": 100.0,
+   "p_top10": 100.0,
+   "rank_90ci": "1-3",
+   "schulze_wins": 67,
+   "minimax_regret": 0.222,
+   "controversy_sd": 0.14,
+   "raters": 5,
+   "H": 9.1,
+   "T": 8.4,
+   "S": 9.6,
+   "F": 8.8,
+   "N": 8.6,
+   "C": 7.0,
+   "A": 9.5,
+   "D": 9.2,
+   "O": 8.3,
+   "P": 9.5
+  },
+  {
+   "rank": 2,
+   "id": 18,
+   "title": "Alien",
+   "year": 1979,
+   "country": "UK/US",
+   "score": 79.4,
+   "panel_only": 82.6,
+   "p_first": 15.33,
+   "p_top3": 96.7,
+   "p_top10": 100.0,
+   "rank_90ci": "1-3",
+   "schulze_wins": 64,
+   "minimax_regret": 0.419,
+   "controversy_sd": 0.12,
+   "raters": 5,
+   "H": 8.6,
+   "T": 8.8,
+   "S": 9.8,
+   "F": 8.5,
+   "N": 8.2,
+   "C": 7.4,
+   "A": 9.8,
+   "D": 9.5,
+   "O": 7.7,
+   "P": 9.3
+  },
+  {
+   "rank": 3,
+   "id": 14,
+   "title": "Jaws",
+   "year": 1975,
+   "country": "US",
+   "score": 78.9,
+   "panel_only": 79.0,
+   "p_first": 15.31,
+   "p_top3": 93.4,
+   "p_top10": 100.0,
+   "rank_90ci": "1-4",
+   "schulze_wins": 65,
+   "minimax_regret": 0.576,
+   "controversy_sd": 0.12,
+   "raters": 5,
+   "H": 6.1,
+   "T": 9.5,
+   "S": 9.8,
+   "F": 7.4,
+   "N": 8.8,
+   "C": 8.9,
+   "A": 9.0,
+   "D": 9.5,
+   "O": 6.2,
+   "P": 9.4
+  },
+  {
+   "rank": 4,
+   "id": 1,
+   "title": "Psycho",
+   "year": 1960,
+   "country": "US",
+   "score": 72.2,
+   "panel_only": 73.7,
+   "p_first": 0.02,
+   "p_top3": 2.1,
+   "p_top10": 100.0,
+   "rank_90ci": "4-6",
+   "schulze_wins": 62,
+   "minimax_regret": 1.048,
+   "controversy_sd": 0.16,
+   "raters": 5,
+   "H": 6.8,
+   "T": 8.7,
+   "S": 9.1,
+   "F": 7.3,
+   "N": 8.9,
+   "C": 7.5,
+   "A": 8.9,
+   "D": 9.4,
+   "O": 8.2,
+   "P": 8.3
+  },
+  {
+   "rank": 5,
+   "id": 51,
+   "title": "The Wailing",
+   "year": 2016,
+   "country": "South Korea",
+   "score": 71.4,
+   "panel_only": 70.1,
+   "p_first": 0.06,
+   "p_top3": 7.1,
+   "p_top10": 100.0,
+   "rank_90ci": "3-8",
+   "schulze_wins": 64,
+   "minimax_regret": 0.902,
+   "controversy_sd": 0.3,
+   "raters": 5,
+   "H": 8.6,
+   "T": 6.8,
+   "S": 8.1,
+   "F": 8.7,
+   "N": 8.2,
+   "C": 8.1,
+   "A": 8.3,
+   "D": 8.1,
+   "O": 8.8,
+   "P": 8.5
+  },
+  {
+   "rank": 6,
+   "id": 8,
+   "title": "Rosemary's Baby",
+   "year": 1968,
+   "country": "US",
+   "score": 67.9,
+   "panel_only": 69.4,
+   "p_first": 0.0,
+   "p_top3": 0.0,
+   "p_top10": 100.0,
+   "rank_90ci": "5-9",
+   "schulze_wins": 55,
+   "minimax_regret": 1.278,
+   "controversy_sd": 0.07,
+   "raters": 5,
+   "H": 7.4,
+   "T": 7.0,
+   "S": 8.1,
+   "F": 8.0,
+   "N": 9.0,
+   "C": 8.4,
+   "A": 7.4,
+   "D": 9.0,
+   "O": 8.3,
+   "P": 8.5
+  },
+  {
+   "rank": 7,
+   "id": 26,
+   "title": "Cure",
+   "year": 1997,
+   "country": "Japan",
+   "score": 67.1,
+   "panel_only": 67.5,
+   "p_first": 0.0,
+   "p_top3": 0.5,
+   "p_top10": 99.2,
+   "rank_90ci": "5-9",
+   "schulze_wins": 53,
+   "minimax_regret": 1.574,
+   "controversy_sd": 0.19,
+   "raters": 5,
+   "H": 7.1,
+   "T": 7.1,
+   "S": 7.2,
+   "F": 8.6,
+   "N": 8.5,
+   "C": 6.9,
+   "A": 8.3,
+   "D": 9.5,
+   "O": 9.4,
+   "P": 8.7
+  },
+  {
+   "rank": 8,
+   "id": 9,
+   "title": "Don't Look Now",
+   "year": 1973,
+   "country": "UK/Italy",
+   "score": 66.6,
+   "panel_only": 68.4,
+   "p_first": 0.0,
+   "p_top3": 0.2,
+   "p_top10": 97.3,
+   "rank_90ci": "5-10",
+   "schulze_wins": 53,
+   "minimax_regret": 1.645,
+   "controversy_sd": 0.1,
+   "raters": 5,
+   "H": 6.1,
+   "T": 5.6,
+   "S": 6.9,
+   "F": 7.8,
+   "N": 8.4,
+   "C": 9.0,
+   "A": 9.7,
+   "D": 8.8,
+   "O": 8.7,
+   "P": 8.6
+  },
+  {
+   "rank": 9,
+   "id": 35,
+   "title": "The Descent (UK cut)",
+   "year": 2005,
+   "country": "UK",
+   "score": 63.6,
+   "panel_only": 60.6,
+   "p_first": 0.0,
+   "p_top3": 0.0,
+   "p_top10": 93.3,
+   "rank_90ci": "6-11",
+   "schulze_wins": 49,
+   "minimax_regret": 1.428,
+   "controversy_sd": 0.16,
+   "raters": 5,
+   "H": 9.2,
+   "T": 8.2,
+   "S": 8.8,
+   "F": 8.6,
+   "N": 7.2,
+   "C": 7.6,
+   "A": 7.7,
+   "D": 7.7,
+   "O": 6.4,
+   "P": 7.8
+  },
+  {
+   "rank": 10,
+   "id": 12,
+   "title": "The Texas Chain Saw Massacre",
+   "year": 1974,
+   "country": "US",
+   "score": 61.1,
+   "panel_only": 61.5,
+   "p_first": 0.0,
+   "p_top3": 0.0,
+   "p_top10": 67.5,
+   "rank_90ci": "7-14",
+   "schulze_wins": 50,
+   "minimax_regret": 2.087,
+   "controversy_sd": 0.12,
+   "raters": 5,
+   "H": 9.9,
+   "T": 7.4,
+   "S": 8.7,
+   "F": 9.9,
+   "N": 6.2,
+   "C": 5.1,
+   "A": 8.0,
+   "D": 8.1,
+   "O": 8.1,
+   "P": 8.8
+  },
+  {
+   "rank": 11,
+   "id": 17,
+   "title": "Invasion of the Body Snatchers",
+   "year": 1978,
+   "country": "US",
+   "score": 57.2,
+   "panel_only": 57.2,
+   "p_first": 0.0,
+   "p_top3": 0.0,
+   "p_top10": 6.6,
+   "rank_90ci": "10-14",
+   "schulze_wins": 48,
+   "minimax_regret": 1.697,
+   "controversy_sd": 0.06,
+   "raters": 5,
+   "H": 7.4,
+   "T": 8.0,
+   "S": 8.0,
+   "F": 8.0,
+   "N": 7.7,
+   "C": 7.5,
+   "A": 7.8,
+   "D": 7.6,
+   "O": 7.2,
+   "P": 8.1
+  },
+  {
+   "rank": 12,
+   "id": 54,
+   "title": "Get Out",
+   "year": 2017,
+   "country": "US",
+   "score": 56.5,
+   "panel_only": 51.0,
+   "p_first": 0.0,
+   "p_top3": 0.0,
+   "p_top10": 25.0,
+   "rank_90ci": "9-18",
+   "schulze_wins": 38,
+   "minimax_regret": 2.384,
+   "controversy_sd": 0.17,
+   "raters": 5,
+   "H": 6.1,
+   "T": 7.5,
+   "S": 7.6,
+   "F": 6.0,
+   "N": 8.8,
+   "C": 8.0,
+   "A": 6.6,
+   "D": 7.5,
+   "O": 9.0,
+   "P": 7.6
+  },
+  {
+   "rank": 13,
+   "id": 28,
+   "title": "Ringu",
+   "year": 1998,
+   "country": "Japan",
+   "score": 55.5,
+   "panel_only": 55.5,
+   "p_first": 0.0,
+   "p_top3": 0.0,
+   "p_top10": 4.3,
+   "rank_90ci": "11-17",
+   "schulze_wins": 43,
+   "minimax_regret": 1.982,
+   "controversy_sd": 0.18,
+   "raters": 5,
+   "H": 8.8,
+   "T": 6.8,
+   "S": 7.6,
+   "F": 8.8,
+   "N": 7.9,
+   "C": 6.6,
+   "A": 6.9,
+   "D": 7.5,
+   "O": 8.2,
+   "P": 7.9
+  },
+  {
+   "rank": 14,
+   "id": 16,
+   "title": "Halloween",
+   "year": 1978,
+   "country": "US",
+   "score": 55.0,
+   "panel_only": 55.0,
+   "p_first": 0.0,
+   "p_top3": 0.0,
+   "p_top10": 4.6,
+   "rank_90ci": "11-18",
+   "schulze_wins": 47,
+   "minimax_regret": 2.266,
+   "controversy_sd": 0.11,
+   "raters": 5,
+   "H": 8.9,
+   "T": 7.4,
+   "S": 9.2,
+   "F": 7.9,
+   "N": 6.3,
+   "C": 6.7,
+   "A": 8.1,
+   "D": 7.9,
+   "O": 6.0,
+   "P": 8.0
+  },
+  {
+   "rank": 15,
+   "id": 38,
+   "title": "The Orphanage",
+   "year": 2007,
+   "country": "Spain",
+   "score": 53.3,
+   "panel_only": 52.3,
+   "p_first": 0.0,
+   "p_top3": 0.0,
+   "p_top10": 1.1,
+   "rank_90ci": "12-18",
+   "schulze_wins": 36,
+   "minimax_regret": 2.122,
+   "controversy_sd": 0.08,
+   "raters": 5,
+   "H": 7.4,
+   "T": 5.5,
+   "S": 7.4,
+   "F": 7.3,
+   "N": 8.3,
+   "C": 9.0,
+   "A": 7.3,
+   "D": 7.4,
+   "O": 6.2,
+   "P": 7.3
+  },
+  {
+   "rank": 16,
+   "id": 23,
+   "title": "Misery",
+   "year": 1990,
+   "country": "US",
+   "score": 52.8,
+   "panel_only": 52.7,
+   "p_first": 0.0,
+   "p_top3": 0.0,
+   "p_top10": 1.0,
+   "rank_90ci": "12-19",
+   "schulze_wins": 40,
+   "minimax_regret": 2.304,
+   "controversy_sd": 0.1,
+   "raters": 5,
+   "H": 5.8,
+   "T": 9.0,
+   "S": 8.6,
+   "F": 7.0,
+   "N": 8.1,
+   "C": 8.5,
+   "A": 6.4,
+   "D": 7.4,
+   "O": 6.0,
+   "P": 7.5
+  },
+  {
+   "rank": 17,
+   "id": 39,
+   "title": "REC",
+   "year": 2007,
+   "country": "Spain",
+   "score": 51.5,
+   "panel_only": 47.7,
+   "p_first": 0.0,
+   "p_top3": 0.0,
+   "p_top10": 0.0,
+   "rank_90ci": "13-20",
+   "schulze_wins": 34,
+   "minimax_regret": 2.363,
+   "controversy_sd": 0.07,
+   "raters": 5,
+   "H": 9.3,
+   "T": 8.3,
+   "S": 8.9,
+   "F": 8.3,
+   "N": 6.3,
+   "C": 5.4,
+   "A": 7.1,
+   "D": 7.6,
+   "O": 6.1,
+   "P": 6.9
+  },
+  {
+   "rank": 18,
+   "id": 47,
+   "title": "It Follows",
+   "year": 2014,
+   "country": "US",
+   "score": 49.6,
+   "panel_only": 49.6,
+   "p_first": 0.0,
+   "p_top3": 0.0,
+   "p_top10": 0.0,
+   "rank_90ci": "14-22",
+   "schulze_wins": 33,
+   "minimax_regret": 2.299,
+   "controversy_sd": 0.14,
+   "raters": 5,
+   "H": 8.4,
+   "T": 6.3,
+   "S": 8.0,
+   "F": 7.8,
+   "N": 6.3,
+   "C": 6.5,
+   "A": 8.1,
+   "D": 7.5,
+   "O": 8.0,
+   "P": 7.2
+  },
+  {
+   "rank": 19,
+   "id": 66,
+   "title": "Weapons",
+   "year": 2025,
+   "country": "US",
+   "score": 47.7,
+   "panel_only": 42.0,
+   "p_first": 0.0,
+   "p_top3": 0.0,
+   "p_top10": 0.0,
+   "rank_90ci": "15-25",
+   "schulze_wins": 22,
+   "minimax_regret": 2.499,
+   "controversy_sd": 0.19,
+   "raters": 5,
+   "H": 7.4,
+   "T": 6.6,
+   "S": 7.4,
+   "F": 6.5,
+   "N": 7.8,
+   "C": 7.0,
+   "A": 7.1,
+   "D": 7.1,
+   "O": 7.3,
+   "P": 6.5
+  },
+  {
+   "rank": 20,
+   "id": 58,
+   "title": "The Invisible Man",
+   "year": 2020,
+   "country": "US",
+   "score": 47.5,
+   "panel_only": 44.3,
+   "p_first": 0.0,
+   "p_top3": 0.0,
+   "p_top10": 0.0,
+   "rank_90ci": "17-24",
+   "schulze_wins": 25,
+   "minimax_regret": 2.464,
+   "controversy_sd": 0.13,
+   "raters": 5,
+   "H": 6.0,
+   "T": 8.8,
+   "S": 8.2,
+   "F": 6.4,
+   "N": 7.5,
+   "C": 7.8,
+   "A": 7.1,
+   "D": 7.0,
+   "O": 6.3,
+   "P": 6.1
+  },
+  {
+   "rank": 21,
+   "id": 27,
+   "title": "Funny Games",
+   "year": 1997,
+   "country": "Austria",
+   "score": 43.3,
+   "panel_only": 43.3,
+   "p_first": 0.0,
+   "p_top3": 0.0,
+   "p_top10": 0.0,
+   "rank_90ci": "19-27",
+   "schulze_wins": 24,
+   "minimax_regret": 2.633,
+   "controversy_sd": 0.07,
+   "raters": 5,
+   "H": 5.8,
+   "T": 7.0,
+   "S": 7.5,
+   "F": 7.7,
+   "N": 7.2,
+   "C": 6.2,
+   "A": 6.2,
+   "D": 7.9,
+   "O": 7.6,
+   "P": 6.3
+  },
+  {
+   "rank": 22,
+   "id": 63,
+   "title": "When Evil Lurks",
+   "year": 2023,
+   "country": "Argentina",
+   "score": 42.7,
+   "panel_only": 41.3,
+   "p_first": 0.0,
+   "p_top3": 0.0,
+   "p_top10": 0.0,
+   "rank_90ci": "19-27",
+   "schulze_wins": 18,
+   "minimax_regret": 2.933,
+   "controversy_sd": 0.12,
+   "raters": 5,
+   "H": 9.4,
+   "T": 6.3,
+   "S": 7.7,
+   "F": 8.6,
+   "N": 6.0,
+   "C": 6.2,
+   "A": 6.4,
+   "D": 6.3,
+   "O": 7.7,
+   "P": 6.8
+  },
+  {
+   "rank": 23,
+   "id": 7,
+   "title": "Night of the Living Dead",
+   "year": 1968,
+   "country": "US",
+   "score": 42.7,
+   "panel_only": 42.7,
+   "p_first": 0.0,
+   "p_top3": 0.0,
+   "p_top10": 0.0,
+   "rank_90ci": "19-28",
+   "schulze_wins": 21,
+   "minimax_regret": 3.094,
+   "controversy_sd": 0.16,
+   "raters": 5,
+   "H": 8.7,
+   "T": 7.8,
+   "S": 8.0,
+   "F": 7.6,
+   "N": 7.1,
+   "C": 6.3,
+   "A": 5.7,
+   "D": 6.6,
+   "O": 7.9,
+   "P": 7.6
+  },
+  {
+   "rank": 24,
+   "id": 62,
+   "title": "Speak No Evil",
+   "year": 2022,
+   "country": "Denmark",
+   "score": 42.6,
+   "panel_only": 42.6,
+   "p_first": 0.0,
+   "p_top3": 0.0,
+   "p_top10": 0.0,
+   "rank_90ci": "20-27",
+   "schulze_wins": 19,
+   "minimax_regret": 2.767,
+   "controversy_sd": 0.13,
+   "raters": 5,
+   "H": 6.4,
+   "T": 6.3,
+   "S": 7.4,
+   "F": 8.0,
+   "N": 6.6,
+   "C": 6.9,
+   "A": 6.3,
+   "D": 7.2,
+   "O": 7.2,
+   "P": 7.2
+  },
+  {
+   "rank": 25,
+   "id": 52,
+   "title": "Train to Busan",
+   "year": 2016,
+   "country": "South Korea",
+   "score": 42.2,
+   "panel_only": 39.6,
+   "p_first": 0.0,
+   "p_top3": 0.0,
+   "p_top10": 0.0,
+   "rank_90ci": "20-29",
+   "schulze_wins": 16,
+   "minimax_regret": 2.891,
+   "controversy_sd": 0.11,
+   "raters": 5,
+   "H": 6.8,
+   "T": 9.2,
+   "S": 8.4,
+   "F": 5.8,
+   "N": 6.9,
+   "C": 8.2,
+   "A": 7.0,
+   "D": 6.9,
+   "O": 5.1,
+   "P": 6.7
+  },
+  {
+   "rank": 26,
+   "id": 36,
+   "title": "Noroi: The Curse",
+   "year": 2005,
+   "country": "Japan",
+   "score": 41.8,
+   "panel_only": 41.8,
+   "p_first": 0.0,
+   "p_top3": 0.0,
+   "p_top10": 0.0,
+   "rank_90ci": "18-29",
+   "schulze_wins": 11,
+   "minimax_regret": 3.236,
+   "controversy_sd": 0.25,
+   "raters": 5,
+   "H": 9.2,
+   "T": 5.5,
+   "S": 7.0,
+   "F": 8.5,
+   "N": 8.0,
+   "C": 5.3,
+   "A": 5.2,
+   "D": 6.7,
+   "O": 8.1,
+   "P": 7.2
+  },
+  {
+   "rank": 27,
+   "id": 13,
+   "title": "Black Christmas",
+   "year": 1974,
+   "country": "Canada",
+   "score": 40.6,
+   "panel_only": 40.6,
+   "p_first": 0.0,
+   "p_top3": 0.0,
+   "p_top10": 0.0,
+   "rank_90ci": "22-28",
+   "schulze_wins": 17,
+   "minimax_regret": 2.793,
+   "controversy_sd": 0.04,
+   "raters": 5,
+   "H": 8.3,
+   "T": 7.0,
+   "S": 7.6,
+   "F": 7.6,
+   "N": 6.5,
+   "C": 6.6,
+   "A": 6.9,
+   "D": 7.0,
+   "O": 6.9,
+   "P": 6.7
+  },
+  {
+   "rank": 28,
+   "id": 44,
+   "title": "I Saw the Devil",
+   "year": 2010,
+   "country": "South Korea",
+   "score": 39.5,
+   "panel_only": 39.5,
+   "p_first": 0.0,
+   "p_top3": 0.0,
+   "p_top10": 0.0,
+   "rank_90ci": "22-29",
+   "schulze_wins": 12,
+   "minimax_regret": 2.904,
+   "controversy_sd": 0.05,
+   "raters": 5,
+   "H": 5.5,
+   "T": 8.7,
+   "S": 8.0,
+   "F": 6.8,
+   "N": 6.4,
+   "C": 6.8,
+   "A": 7.7,
+   "D": 6.6,
+   "O": 6.3,
+   "P": 6.5
+  },
+  {
+   "rank": 29,
+   "id": 45,
+   "title": "Kill List",
+   "year": 2011,
+   "country": "UK",
+   "score": 36.0,
+   "panel_only": 36.0,
+   "p_first": 0.0,
+   "p_top3": 0.0,
+   "p_top10": 0.0,
+   "rank_90ci": "26-31",
+   "schulze_wins": 8,
+   "minimax_regret": 3.108,
+   "controversy_sd": 0.11,
+   "raters": 5,
+   "H": 6.6,
+   "T": 6.2,
+   "S": 6.7,
+   "F": 7.9,
+   "N": 6.0,
+   "C": 7.4,
+   "A": 6.4,
+   "D": 6.5,
+   "O": 7.6,
+   "P": 6.7
+  },
+  {
+   "rank": 30,
+   "id": 60,
+   "title": "Barbarian",
+   "year": 2022,
+   "country": "US",
+   "score": 33.9,
+   "panel_only": 33.9,
+   "p_first": 0.0,
+   "p_top3": 0.0,
+   "p_top10": 0.0,
+   "rank_90ci": "28-32",
+   "schulze_wins": 5,
+   "minimax_regret": 3.383,
+   "controversy_sd": 0.06,
+   "raters": 5,
+   "H": 8.0,
+   "T": 6.8,
+   "S": 7.6,
+   "F": 7.0,
+   "N": 6.6,
+   "C": 6.2,
+   "A": 6.3,
+   "D": 6.3,
+   "O": 7.3,
+   "P": 5.8
+  },
+  {
+   "rank": 31,
+   "id": 61,
+   "title": "Talk to Me",
+   "year": 2022,
+   "country": "Australia",
+   "score": 32.4,
+   "panel_only": 32.4,
+   "p_first": 0.0,
+   "p_top3": 0.0,
+   "p_top10": 0.0,
+   "rank_90ci": "29-32",
+   "schulze_wins": 4,
+   "minimax_regret": 3.335,
+   "controversy_sd": 0.16,
+   "raters": 5,
+   "H": 8.5,
+   "T": 5.6,
+   "S": 7.0,
+   "F": 7.0,
+   "N": 6.5,
+   "C": 7.3,
+   "A": 6.5,
+   "D": 6.4,
+   "O": 6.3,
+   "P": 5.9
+  },
+  {
+   "rank": 32,
+   "id": 57,
+   "title": "Impetigore",
+   "year": 2019,
+   "country": "Indonesia",
+   "score": 29.1,
+   "panel_only": 26.2,
+   "p_first": 0.0,
+   "p_top3": 0.0,
+   "p_top10": 0.0,
+   "rank_90ci": "30-32",
+   "schulze_wins": 3,
+   "minimax_regret": 3.538,
+   "controversy_sd": 0.18,
+   "raters": 5,
+   "H": 8.5,
+   "T": 6.0,
+   "S": 6.7,
+   "F": 6.9,
+   "N": 6.3,
+   "C": 6.1,
+   "A": 6.9,
+   "D": 5.9,
+   "O": 6.4,
+   "P": 5.6
+  },
+  {
+   "rank": 33,
+   "id": 64,
+   "title": "Longlegs",
+   "year": 2024,
+   "country": "US",
+   "score": 22.0,
+   "panel_only": 22.0,
+   "p_first": 0.0,
+   "p_top3": 0.0,
+   "p_top10": 0.0,
+   "rank_90ci": "32-34",
+   "schulze_wins": 1,
+   "minimax_regret": 4.06,
+   "controversy_sd": 0.12,
+   "raters": 5,
+   "H": 7.7,
+   "T": 6.7,
+   "S": 6.1,
+   "F": 7.1,
+   "N": 5.2,
+   "C": 5.9,
+   "A": 7.8,
+   "D": 6.1,
+   "O": 6.0,
+   "P": 5.4
+  },
+  {
+   "rank": 34,
+   "id": 59,
+   "title": "Saloum",
+   "year": 2021,
+   "country": "Senegal",
+   "score": 18.1,
+   "panel_only": 14.2,
+   "p_first": 0.0,
+   "p_top3": 0.0,
+   "p_top10": 0.0,
+   "rank_90ci": "33-34",
+   "schulze_wins": 0,
+   "minimax_regret": 4.468,
+   "controversy_sd": 0.25,
+   "raters": 5,
+   "H": 5.9,
+   "T": 6.9,
+   "S": 6.1,
+   "F": 5.1,
+   "N": 6.2,
+   "C": 6.4,
+   "A": 6.3,
+   "D": 5.4,
+   "O": 7.2,
+   "P": 5.2
+  }
+ ],
+ "ineligible": [
+  {
+   "title": "The Innocents",
+   "H": 7.9,
+   "T": 4.9,
+   "score": 74.5
+  },
+  {
+   "title": "The Vanishing (Spoorloos)",
+   "H": 4.2,
+   "T": 8.0,
+   "score": 70.7
+  },
+  {
+   "title": "Hereditary",
+   "H": 9.4,
+   "T": 4.6,
+   "score": 68.8
+  },
+  {
+   "title": "The Silence of the Lambs",
+   "H": 4.4,
+   "T": 9.7,
+   "score": 67.7
+  },
+  {
+   "title": "The Shining",
+   "H": 9.0,
+   "T": 5.4,
+   "score": 67.5
+  },
+  {
+   "title": "The Exorcist",
+   "H": 9.4,
+   "T": 4.4,
+   "score": 67.2
+  },
+  {
+   "title": "Memories of Murder",
+   "H": 3.0,
+   "T": 8.6,
+   "score": 67.2
+  },
+  {
+   "title": "Se7en",
+   "H": 4.4,
+   "T": 9.2,
+   "score": 66.7
+  },
+  {
+   "title": "Les Diaboliques",
+   "H": 5.1,
+   "T": 8.9,
+   "score": 58.8
+  },
+  {
+   "title": "The Witch",
+   "H": 8.6,
+   "T": 3.3,
+   "score": 56.8
+  },
+  {
+   "title": "Under the Shadow",
+   "H": 7.8,
+   "T": 5.4,
+   "score": 55.2
+  },
+  {
+   "title": "The Others",
+   "H": 7.8,
+   "T": 5.0,
+   "score": 52.8
+  },
+  {
+   "title": "The Chaser",
+   "H": 3.9,
+   "T": 9.8,
+   "score": 52.5
+  },
+  {
+   "title": "Audition",
+   "H": 7.1,
+   "T": 5.0,
+   "score": 51.7
+  },
+  {
+   "title": "Let the Right One In",
+   "H": 6.6,
+   "T": 3.9,
+   "score": 50.9
+  },
+  {
+   "title": "Repulsion",
+   "H": 7.0,
+   "T": 4.2,
+   "score": 50.0
+  },
+  {
+   "title": "Green Room",
+   "H": 5.2,
+   "T": 9.4,
+   "score": 50.0
+  },
+  {
+   "title": "The Sixth Sense",
+   "H": 6.5,
+   "T": 4.9,
+   "score": 47.2
+  },
+  {
+   "title": "The Babadook",
+   "H": 7.8,
+   "T": 4.2,
+   "score": 47.1
+  },
+  {
+   "title": "Onibaba",
+   "H": 6.0,
+   "T": 4.2,
+   "score": 45.6
+  },
+  {
+   "title": "A Tale of Two Sisters",
+   "H": 8.0,
+   "T": 4.4,
+   "score": 43.9
+  },
+  {
+   "title": "Bring Her Back",
+   "H": 8.4,
+   "T": 5.2,
+   "score": 43.1
+  },
+  {
+   "title": "The Invitation",
+   "H": 4.5,
+   "T": 8.1,
+   "score": 42.4
+  },
+  {
+   "title": "Lake Mungo",
+   "H": 7.1,
+   "T": 3.7,
+   "score": 42.3
+  },
+  {
+   "title": "The Wicker Man",
+   "H": 5.1,
+   "T": 6.1,
+   "score": 41.5
+  },
+  {
+   "title": "Tumbbad",
+   "H": 7.3,
+   "T": 5.0,
+   "score": 41.4
+  },
+  {
+   "title": "Pulse (Kairo)",
+   "H": 8.8,
+   "T": 3.2,
+   "score": 41.4
+  },
+  {
+   "title": "Eyes Without a Face",
+   "H": 6.5,
+   "T": 4.4,
+   "score": 39.2
+  },
+  {
+   "title": "Possession",
+   "H": 6.6,
+   "T": 3.5,
+   "score": 38.5
+  },
+  {
+   "title": "The Host",
+   "H": 5.0,
+   "T": 7.5,
+   "score": 36.7
+  },
+  {
+   "title": "Martyrs",
+   "H": 8.7,
+   "T": 4.6,
+   "score": 36.6
+  },
+  {
+   "title": "Sinners",
+   "H": 5.8,
+   "T": 5.2,
+   "score": 35.7
+  },
+  {
+   "title": "Suspiria",
+   "H": 8.8,
+   "T": 4.2,
+   "score": 30.0
+  },
+  {
+   "title": "The Substance",
+   "H": 6.9,
+   "T": 3.6,
+   "score": 27.8
+  }
+ ],
+ "purpose": {
+  "balanced": [
+   [
+    "The Thing",
+    1982,
+    81.7
+   ],
+   [
+    "Alien",
+    1979,
+    79.4
+   ],
+   [
+    "Jaws",
+    1975,
+    78.9
+   ],
+   [
+    "Psycho",
+    1960,
+    72.2
+   ],
+   [
+    "The Wailing",
+    2016,
+    71.4
+   ],
+   [
+    "Rosemary's Baby",
+    1968,
+    67.9
+   ],
+   [
+    "Cure",
+    1997,
+    67.1
+   ],
+   [
+    "Don't Look Now",
+    1973,
+    66.6
+   ],
+   [
+    "The Descent (UK cut)",
+    2005,
+    63.6
+   ],
+   [
+    "The Texas Chain Saw Massacre",
+    1974,
+    61.1
+   ]
+  ],
+  "horror_max": [
+   [
+    "The Thing",
+    1982,
+    82.6
+   ],
+   [
+    "Alien",
+    1979,
+    80.0
+   ],
+   [
+    "The Texas Chain Saw Massacre",
+    1974,
+    74.3
+   ],
+   [
+    "Jaws",
+    1975,
+    73.9
+   ],
+   [
+    "The Wailing",
+    2016,
+    72.0
+   ],
+   [
+    "The Descent (UK cut)",
+    2005,
+    68.8
+   ],
+   [
+    "Psycho",
+    1960,
+    66.8
+   ],
+   [
+    "Cure",
+    1997,
+    65.6
+   ],
+   [
+    "Rosemary's Baby",
+    1968,
+    63.4
+   ],
+   [
+    "Halloween",
+    1978,
+    62.5
+   ]
+  ],
+  "psych_mystery": [
+   [
+    "The Thing",
+    1982,
+    78.5
+   ],
+   [
+    "Jaws",
+    1975,
+    74.7
+   ],
+   [
+    "Alien",
+    1979,
+    74.0
+   ],
+   [
+    "The Wailing",
+    2016,
+    71.8
+   ],
+   [
+    "Psycho",
+    1960,
+    70.5
+   ],
+   [
+    "Rosemary's Baby",
+    1968,
+    70.0
+   ],
+   [
+    "Cure",
+    1997,
+    68.4
+   ],
+   [
+    "Don't Look Now",
+    1973,
+    66.4
+   ],
+   [
+    "Get Out",
+    2017,
+    61.0
+   ],
+   [
+    "The Descent (UK cut)",
+    2005,
+    60.7
+   ]
+  ],
+  "adrenaline": [
+   [
+    "The Thing",
+    1982,
+    82.8
+   ],
+   [
+    "Alien",
+    1979,
+    82.3
+   ],
+   [
+    "Jaws",
+    1975,
+    82.1
+   ],
+   [
+    "Psycho",
+    1960,
+    71.3
+   ],
+   [
+    "The Descent (UK cut)",
+    2005,
+    69.5
+   ],
+   [
+    "The Wailing",
+    2016,
+    69.3
+   ],
+   [
+    "Halloween",
+    1978,
+    67.3
+   ],
+   [
+    "The Texas Chain Saw Massacre",
+    1974,
+    66.8
+   ],
+   [
+    "Rosemary's Baby",
+    1968,
+    63.9
+   ],
+   [
+    "REC",
+    2007,
+    60.9
+   ]
+  ],
+  "craft": [
+   [
+    "The Thing",
+    1982,
+    80.6
+   ],
+   [
+    "Alien",
+    1979,
+    79.9
+   ],
+   [
+    "Jaws",
+    1975,
+    77.9
+   ],
+   [
+    "Don't Look Now",
+    1973,
+    73.9
+   ],
+   [
+    "Psycho",
+    1960,
+    73.7
+   ],
+   [
+    "Cure",
+    1997,
+    70.7
+   ],
+   [
+    "The Wailing",
+    2016,
+    69.8
+   ],
+   [
+    "Rosemary's Baby",
+    1968,
+    66.1
+   ],
+   [
+    "The Descent (UK cut)",
+    2005,
+    59.2
+   ],
+   [
+    "The Texas Chain Saw Massacre",
+    1974,
+    58.3
+   ]
+  ],
+  "story_first": [
+   [
+    "Jaws",
+    1975,
+    75.5
+   ],
+   [
+    "The Thing",
+    1982,
+    72.2
+   ],
+   [
+    "Rosemary's Baby",
+    1968,
+    70.0
+   ],
+   [
+    "The Wailing",
+    2016,
+    70.0
+   ],
+   [
+    "Don't Look Now",
+    1973,
+    69.6
+   ],
+   [
+    "Alien",
+    1979,
+    69.2
+   ],
+   [
+    "Psycho",
+    1960,
+    68.6
+   ],
+   [
+    "Cure",
+    1997,
+    64.6
+   ],
+   [
+    "Get Out",
+    2017,
+    64.4
+   ],
+   [
+    "The Orphanage",
+    2007,
+    59.0
+   ]
+  ],
+  "equal": [
+   [
+    "The Thing",
+    1982,
+    79.8
+   ],
+   [
+    "Alien",
+    1979,
+    77.2
+   ],
+   [
+    "Jaws",
+    1975,
+    76.8
+   ],
+   [
+    "The Wailing",
+    2016,
+    71.6
+   ],
+   [
+    "Psycho",
+    1960,
+    71.3
+   ],
+   [
+    "Don't Look Now",
+    1973,
+    70.8
+   ],
+   [
+    "Cure",
+    1997,
+    69.7
+   ],
+   [
+    "Rosemary's Baby",
+    1968,
+    68.4
+   ],
+   [
+    "The Descent (UK cut)",
+    2005,
+    59.8
+   ],
+   [
+    "The Texas Chain Saw Massacre",
+    1974,
+    58.8
+   ]
+  ],
+  "decorrelated": [
+   [
+    "The Thing",
+    1982,
+    81.8
+   ],
+   [
+    "Alien",
+    1979,
+    79.5
+   ],
+   [
+    "Jaws",
+    1975,
+    78.7
+   ],
+   [
+    "Psycho",
+    1960,
+    72.0
+   ],
+   [
+    "The Wailing",
+    2016,
+    71.8
+   ],
+   [
+    "Rosemary's Baby",
+    1968,
+    67.8
+   ],
+   [
+    "Cure",
+    1997,
+    66.8
+   ],
+   [
+    "Don't Look Now",
+    1973,
+    66.5
+   ],
+   [
+    "The Descent (UK cut)",
+    2005,
+    63.9
+   ],
+   [
+    "The Texas Chain Saw Massacre",
+    1974,
+    61.6
+   ]
+  ],
+  "panel_only_no_priors": [
+   [
+    "The Thing",
+    1982,
+    83.1
+   ],
+   [
+    "Alien",
+    1979,
+    82.6
+   ],
+   [
+    "Jaws",
+    1975,
+    79.0
+   ],
+   [
+    "Psycho",
+    1960,
+    73.7
+   ],
+   [
+    "The Wailing",
+    2016,
+    70.1
+   ],
+   [
+    "Rosemary's Baby",
+    1968,
+    69.4
+   ],
+   [
+    "Don't Look Now",
+    1973,
+    68.4
+   ],
+   [
+    "Cure",
+    1997,
+    67.5
+   ],
+   [
+    "The Texas Chain Saw Massacre",
+    1974,
+    61.5
+   ],
+   [
+    "The Descent (UK cut)",
+    2005,
+    60.6
+   ]
+  ],
+  "modern_2000plus": [
+   [
+    "The Wailing",
+    2016,
+    71.4
+   ],
+   [
+    "The Descent (UK cut)",
+    2005,
+    63.6
+   ],
+   [
+    "Get Out",
+    2017,
+    56.5
+   ],
+   [
+    "The Orphanage",
+    2007,
+    53.3
+   ],
+   [
+    "REC",
+    2007,
+    51.5
+   ],
+   [
+    "It Follows",
+    2014,
+    49.6
+   ],
+   [
+    "Weapons",
+    2025,
+    47.7
+   ],
+   [
+    "The Invisible Man",
+    2020,
+    47.5
+   ],
+   [
+    "When Evil Lurks",
+    2023,
+    42.7
+   ],
+   [
+    "Speak No Evil",
+    2022,
+    42.6
+   ]
+  ],
+  "recent_2020plus": [
+   [
+    "Weapons",
+    2025,
+    47.7
+   ],
+   [
+    "The Invisible Man",
+    2020,
+    47.5
+   ],
+   [
+    "When Evil Lurks",
+    2023,
+    42.7
+   ],
+   [
+    "Speak No Evil",
+    2022,
+    42.6
+   ],
+   [
+    "Barbarian",
+    2022,
+    33.9
+   ],
+   [
+    "Talk to Me",
+    2022,
+    32.4
+   ],
+   [
+    "Longlegs",
+    2024,
+    22.0
+   ],
+   [
+    "Saloum",
+    2021,
+    18.1
+   ]
+  ],
+  "non_us": [
+   [
+    "The Wailing",
+    2016,
+    71.4
+   ],
+   [
+    "Cure",
+    1997,
+    67.1
+   ],
+   [
+    "Don't Look Now",
+    1973,
+    66.6
+   ],
+   [
+    "The Descent (UK cut)",
+    2005,
+    63.6
+   ],
+   [
+    "Ringu",
+    1998,
+    55.5
+   ],
+   [
+    "The Orphanage",
+    2007,
+    53.3
+   ],
+   [
+    "REC",
+    2007,
+    51.5
+   ],
+   [
+    "Funny Games",
+    1997,
+    43.3
+   ],
+   [
+    "When Evil Lurks",
+    2023,
+    42.7
+   ],
+   [
+    "Speak No Evil",
+    2022,
+    42.6
+   ]
+  ],
+  "overlooked_not_in_any_prior_list": [
+   [
+    "Halloween",
+    1978,
+    55.0
+   ],
+   [
+    "It Follows",
+    2014,
+    49.6
+   ],
+   [
+    "Funny Games",
+    1997,
+    43.3
+   ],
+   [
+    "Night of the Living Dead",
+    1968,
+    42.7
+   ],
+   [
+    "Speak No Evil",
+    2022,
+    42.6
+   ],
+   [
+    "Noroi: The Curse",
+    2005,
+    41.8
+   ],
+   [
+    "Black Christmas",
+    1974,
+    40.6
+   ],
+   [
+    "I Saw the Devil",
+    2010,
+    39.5
+   ],
+   [
+    "Kill List",
+    2011,
+    36.0
+   ],
+   [
+    "Barbarian",
+    2022,
+    33.9
+   ]
+  ]
+ },
+ "pareto_front": [
+  "Psycho",
+  "Rosemary's Baby",
+  "Don't Look Now",
+  "The Texas Chain Saw Massacre",
+  "Jaws",
+  "Alien",
+  "The Thing",
+  "Cure",
+  "The Descent (UK cut)",
+  "The Orphanage",
+  "The Wailing",
+  "Get Out",
+  "The Invisible Man"
+ ],
+ "minimax_regret_top5": [
+  [
+   "The Thing",
+   0.222
+  ],
+  [
+   "Alien",
+   0.419
+  ],
+  [
+   "Jaws",
+   0.576
+  ],
+  [
+   "The Wailing",
+   0.902
+  ],
+  [
+   "Psycho",
+   1.048
+  ]
+ ],
+ "v2_vs_v4_rank": [
+  [
+   "Psycho",
+   9,
+   4
+  ],
+  [
+   "Les Diaboliques",
+   11,
+   null
+  ],
+  [
+   "Rosemary's Baby",
+   15,
+   6
+  ],
+  [
+   "Don't Look Now",
+   21,
+   8
+  ],
+  [
+   "The Exorcist",
+   12,
+   null
+  ],
+  [
+   "The Wicker Man",
+   30,
+   null
+  ],
+  [
+   "The Texas Chain Saw Massacre",
+   19,
+   10
+  ],
+  [
+   "Jaws",
+   1,
+   3
+  ],
+  [
+   "Invasion of the Body Snatchers",
+   22,
+   11
+  ],
+  [
+   "Alien",
+   6,
+   2
+  ],
+  [
+   "The Shining",
+   20,
+   null
+  ],
+  [
+   "The Thing",
+   4,
+   1
+  ],
+  [
+   "The Vanishing (Spoorloos)",
+   7,
+   null
+  ],
+  [
+   "Misery",
+   29,
+   16
+  ],
+  [
+   "The Silence of the Lambs",
+   8,
+   null
+  ],
+  [
+   "Se7en",
+   3,
+   null
+  ],
+  [
+   "Cure",
+   10,
+   7
+  ],
+  [
+   "Ringu",
+   25,
+   13
+  ],
+  [
+   "The Sixth Sense",
+   16,
+   null
+  ],
+  [
+   "A Tale of Two Sisters",
+   26,
+   null
+  ],
+  [
+   "The Descent (UK cut)",
+   13,
+   9
+  ],
+  [
+   "The Orphanage",
+   28,
+   15
+  ],
+  [
+   "REC",
+   17,
+   17
+  ],
+  [
+   "Green Room",
+   27,
+   null
+  ],
+  [
+   "The Wailing",
+   2,
+   5
+  ],
+  [
+   "Get Out",
+   5,
+   12
+  ],
+  [
+   "Hereditary",
+   14,
+   null
+  ],
+  [
+   "The Invisible Man",
+   23,
+   20
+  ],
+  [
+   "The Substance",
+   24,
+   null
+  ],
+  [
+   "Weapons",
+   18,
+   19
+  ],
+  [
+   "Bring Her Back",
+   40,
+   null
+  ],
+  [
+   "Sinners",
+   32,
+   null
+  ]
+ ],
+ "schulze_top10": [
+  "The Thing",
+  "Jaws",
+  "Alien",
+  "The Wailing",
+  "Psycho",
+  "Rosemary's Baby",
+  "Don't Look Now",
+  "Cure",
+  "The Texas Chain Saw Massacre",
+  "The Descent (UK cut)"
+ ],
+ "head_to_head_raters_prefer_row_over_col": {
+  "The Thing": {
+   "Alien": "7-2",
+   "Jaws": "7-2",
+   "Psycho": "7-0",
+   "The Wailing": "6-3",
+   "Rosemary's Baby": "7-0"
+  },
+  "Alien": {
+   "The Thing": "2-7",
+   "Jaws": "5-4",
+   "Psycho": "6-1",
+   "The Wailing": "4-5",
+   "Rosemary's Baby": "6-1"
+  },
+  "Jaws": {
+   "The Thing": "2-7",
+   "Alien": "4-5",
+   "Psycho": "6-1",
+   "The Wailing": "7-2",
+   "Rosemary's Baby": "7-0"
+  },
+  "Psycho": {
+   "The Thing": "0-7",
+   "Alien": "1-6",
+   "Jaws": "1-6",
+   "The Wailing": "3-4",
+   "Rosemary's Baby": "5-1"
+  },
+  "The Wailing": {
+   "The Thing": "3-6",
+   "Alien": "5-4",
+   "Jaws": "2-7",
+   "Psycho": "4-3",
+   "Rosemary's Baby": "4-3"
+  },
+  "Rosemary's Baby": {
+   "The Thing": "0-7",
+   "Alien": "1-6",
+   "Jaws": "0-7",
+   "Psycho": "1-5",
+   "The Wailing": "3-4"
+  }
+ },
+ "weights_decorrelated": {
+  "S": 0.228,
+  "F": 0.19,
+  "N": 0.154,
+  "C": 0.104,
+  "A": 0.122,
+  "D": 0.085,
+  "O": 0.075,
+  "P": 0.043
+ }
+}

@@ -1,0 +1,30 @@
+ 1 The Thing                    1982  81.7 P1=69.27% T10=100.0% CI=   1-3 sch=67 sd=0.14
+ 2 Alien                        1979  79.4 P1=15.33% T10=100.0% CI=   1-3 sch=64 sd=0.12
+ 3 Jaws                         1975  78.9 P1=15.31% T10=100.0% CI=   1-4 sch=65 sd=0.12
+ 4 Psycho                       1960  72.2 P1= 0.02% T10=100.0% CI=   4-6 sch=62 sd=0.16
+ 5 The Wailing                  2016  71.4 P1= 0.06% T10=100.0% CI=   3-8 sch=64 sd=0.3
+ 6 Rosemary's Baby              1968  67.9 P1=  0.0% T10=100.0% CI=   5-9 sch=55 sd=0.07
+ 7 Cure                         1997  67.1 P1=  0.0% T10= 99.2% CI=   5-9 sch=53 sd=0.19
+ 8 Don't Look Now               1973  66.6 P1=  0.0% T10= 97.3% CI=  5-10 sch=53 sd=0.1
+ 9 The Descent (UK cut)         2005  63.6 P1=  0.0% T10= 93.3% CI=  6-11 sch=49 sd=0.16
+10 The Texas Chain Saw Massacre 1974  61.1 P1=  0.0% T10= 67.5% CI=  7-14 sch=50 sd=0.12
+11 Invasion of the Body Snatche 1978  57.2 P1=  0.0% T10=  6.6% CI= 10-14 sch=48 sd=0.06
+12 Get Out                      2017  56.5 P1=  0.0% T10= 25.0% CI=  9-18 sch=38 sd=0.17
+13 Ringu                        1998  55.5 P1=  0.0% T10=  4.3% CI= 11-17 sch=43 sd=0.18
+14 Halloween                    1978  55.0 P1=  0.0% T10=  4.6% CI= 11-18 sch=47 sd=0.11
+15 The Orphanage                2007  53.3 P1=  0.0% T10=  1.1% CI= 12-18 sch=36 sd=0.08
+16 Misery                       1990  52.8 P1=  0.0% T10=  1.0% CI= 12-19 sch=40 sd=0.1
+17 REC                          2007  51.5 P1=  0.0% T10=  0.0% CI= 13-20 sch=34 sd=0.07
+18 It Follows                   2014  49.6 P1=  0.0% T10=  0.0% CI= 14-22 sch=33 sd=0.14
+19 Weapons                      2025  47.7 P1=  0.0% T10=  0.0% CI= 15-25 sch=22 sd=0.19
+20 The Invisible Man            2020  47.5 P1=  0.0% T10=  0.0% CI= 17-24 sch=25 sd=0.13
+21 Funny Games                  1997  43.3 P1=  0.0% T10=  0.0% CI= 19-27 sch=24 sd=0.07
+22 When Evil Lurks              2023  42.7 P1=  0.0% T10=  0.0% CI= 19-27 sch=18 sd=0.12
+23 Night of the Living Dead     1968  42.7 P1=  0.0% T10=  0.0% CI= 19-28 sch=21 sd=0.16
+24 Speak No Evil                2022  42.6 P1=  0.0% T10=  0.0% CI= 20-27 sch=19 sd=0.13
+25 Train to Busan               2016  42.2 P1=  0.0% T10=  0.0% CI= 20-29 sch=16 sd=0.11
+26 Noroi: The Curse             2005  41.8 P1=  0.0% T10=  0.0% CI= 18-29 sch=11 sd=0.25
+27 Black Christmas              1974  40.6 P1=  0.0% T10=  0.0% CI= 22-28 sch=17 sd=0.04
+28 I Saw the Devil              2010  39.5 P1=  0.0% T10=  0.0% CI= 22-29 sch=12 sd=0.05
+29 Kill List                    2011  36.0 P1=  0.0% T10=  0.0% CI= 26-31 sch=8 sd=0.11
+30 Barbarian                    2022  33.9 P1=  0.0% T10=  0.0% CI= 28-32 sch=5 sd=0.06
