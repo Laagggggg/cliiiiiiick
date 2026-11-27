@@ -78,7 +78,8 @@ if os.path.exists(hp):
         Hparts[k] = [-math.log(t) if t == t and t > 0 else np.nan,
                      -math.log(s) if s == s and s > 0 else np.nan,
                      f(row["letterboxd_avg"]), f(row["imdb_rating"]), f(row["rt_critics"]), f(row["rt_audience"])]
-    HZ = np.column_stack([z(Hparts[:, j]) for j in range(6)])
+    HZ = np.column_stack([z(Hparts[:, j]) if np.sum(~np.isnan(Hparts[:, j])) >= 5
+                          else np.full(N, np.nan) for j in range(6)])   # <5 values: cannot standardise
     H = np.array([np.nanmean(r) if np.any(~np.isnan(r)) else np.nan for r in HZ])
 
 # ---------- Layer S: sources
