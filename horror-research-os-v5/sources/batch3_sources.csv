@@ -64,7 +64,27 @@ film_id,title,url,publisher,source_type,language,stance,verified,domains,claim
 29,Audition,https://www.moriareviews.com/horror/audition-1999-odishon.htm,Moria,review,en,positive,snippet,F;N,5 stars; gentle love story turns into extreme on-screen sadism
 29,Audition,https://www.flickeringmyth.com/2016/02/blu-ray-review-audition-1999,Flickering Myth,review,en,positive,snippet,F,4-star Blu-ray review
 29,Audition,https://rottentomatoes.com/m/audition_1999,Rotten Tomatoes,poll_list,en,positive,snippet,F,81% Tomatometer from 81 reviews
-29,Audition,https://www.deepfocusreview.com/reviews/audition,Deep Focus Review,essay,en,positive,snippet,O,Torture scenes invite reading for commentary on gender politics and cultural identity
+29,Audition,https://www.deepfocusreview.com/reviews/audition,Deep Focus Review,essay,en,mixed,snippet,O,Torture scenes invite reading for commentary on gender politics and cultural identity
 29,Audition,https://imdb.com/news/ni64405392,IMDb,essay,en,positive,snippet,C;D,Established Miike in horror and Eihi Shiina as a priestess of the grotesque
 29,Audition,https://mubi.com/en/us/films/audition,MUBI,audience,en,positive,snippet,P,Audience average 7.6/10 from about 8000 ratings
 29,Audition,https://movie.jorudan.co.jp/film/32072/,Jorudan Movie,news,ja,positive,snippet,O,Won FIPRESCI and Dutch critics awards at Rotterdam
+43,Lake Mungo,https://www.sbs.com.au/movies/review/lake-mungo-review,SBS,review,en,positive,snippet,F;D,Genuinely scary despite suburban setting; documentary framing is Anderson's boldest most triumphant choice
+43,Lake Mungo,https://www.rottentomatoes.com/m/10011050_lake_mungo,Rotten Tomatoes,poll_list,en,positive,snippet,C;A;O,96% of critics positive; praised performances emotional weight and subtly eerie images
+43,Lake Mungo,https://uk.news.yahoo.com/lake-mungo-australia-completely-forgotten-173011478.html,Yahoo News UK,retrospective,en,positive,snippet,F;P,Australia's best and scariest home-grown film yet largely forgotten at home
+43,Lake Mungo,https://www.filmink.com.au/?p=113750,FilmInk,retrospective,en,mixed,snippet,O;F,Barely a horror film; mostly about death and mortality; ignored at the box office on release
+43,Lake Mungo,https://www.flickeringmyth.com/dvd-review-lake-mungo-2008,Flickering Myth,review,en,mixed,snippet,S;F,Will not make you jump; falls short of Paranormal Activity style frights
+43,Lake Mungo,https://bloody-disgusting.com/reviews/111857/lake-mungo-horrorfest-10-2/,Bloody Disgusting,review,en,mixed,snippet,N,Story keeps reaching conclusions then twisting into new questions; ultimately unsatisfying
+43,Lake Mungo,https://www.espinof.com/criticas/lake-mungo-escalofriante-falso-documental-duelo-que-continua-siendo-enigma-anos-influencia-terror,Espinof,review,es,positive,snippet,O;N,Chilling grief mockumentary with growing cult; focus on loss not scares; plot twists a lot
+43,Lake Mungo,https://vodzilla.co/reviews/vod-film-review-lake-mungo/,VODzilla,review,en,positive,snippet,C;O,Seems simple familiar horror but proves surprisingly moving
+43,Lake Mungo,https://gravereviews.com/2020/05/04/lake-mungo-2008/,Grave Reviews,review,en,positive,snippet,F;D,Well-crafted horror gem; a rare modern ghost story that actually scares
+43,Lake Mungo,https://wegotthiscovered.com/movies/a-criminally-overlooked-and-entirely-unique-tale-of-terror-demands-renewed-attention/,We Got This Covered,retrospective,en,positive,snippet,O;P,Criminally overlooked and entirely unique tale of terror demanding renewed attention
+43,Lake Mungo,https://theartsdesk.com/film/blu-ray-lake-mungo,The Arts Desk,essay,en,positive,snippet,O;A,Probes the nature of grief; the value of fake images and suburban decadence
+43,Lake Mungo,https://www.proquest.com/docview/1815377059,ProQuest (journal article),academic,en,positive,snippet,O;A,Studies the film as fiction told through documentary realism conventions drawn from TV formats
+43,Lake Mungo,https://imdb.com/title/tt0816556,IMDb,audience,en,mixed,snippet,P,User rating around 6.2/10; viewers divided on slow pace
+43,Lake Mungo,https://kotaku.com/best-halloween-movies-disney-scary-spooky-1851654060/21,Kotaku,poll_list,en,positive,snippet,F,Included in a list of best Halloween movies
+29,Audition,https://brightlightsfilm.com/gore-galore-takashi-miikes-audition/,Bright Lights Film Journal,review,en,negative,snippet,F;O,Gore galore; an audition you may want to skip
+29,Audition,https://legacy.prod.metacritic.com/movie/audition/user-reviews,Metacritic,audience,en,mixed,snippet,N;S,Users say story takes over an hour to start and ending is a confusing rehash
+29,Audition,https://mydramalist.com/769-audition/reviews,MyDramaList,audience,en,mixed,snippet,S,Pacing an undeniable problem; tedious in parts
+29,Audition,https://lwlies.com/articles/audition-takashi-miike-audition-feminist-film-in-disguise/,Little White Lies,essay,en,positive,snippet,O;C,A piercing feminist film in disguise
+29,Audition,https://ejournals.epublishing.ekt.gr/index.php/entertainment/article/download/15960/14349/38482,Entertainment: Journal of Media and Movie Studies,academic,en,positive,snippet,O;C,Lee 2016 analyzes trauma wronged women and damaged childhoods in Ringu and Audition
+29,Audition,https://openscholarship.wustl.edu/art_sci_etds/2940,Washington University in St. Louis,academic,en,positive,snippet,O;C,Rigby 2023 thesis on gendered subjective violence and Asami as female antagonist

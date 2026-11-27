@@ -14,7 +14,9 @@ import numpy as np
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 V4 = os.path.join(os.path.dirname(ROOT), "horror-research-os-v4/output/results_v4_open.json")
-LW = dict(M=0.45, H=0.25, S=0.15, V=0.15)
+LW = dict(M=0.45, H=0.30, S=0.10, V=0.15)
+PRIOR_N = 12   # Beta-prior strength for source stance (shrinks thin/one-sided samples)
+POOL_P = 0.81  # pool-wide positive share (444+0.5*128)/606, used as prior mean
 rng = np.random.default_rng(20261127)
 SIMS = 20000
 
@@ -97,7 +99,7 @@ def src_score(rows):
     v = [STANCE.get(r["stance"].strip().lower(), np.nan) for r in rows]
     v = [x for x in v if x == x]
     if not v: return np.nan
-    p = (sum(v) + 1) / (len(v) + 2)
+    p = (sum(v) + PRIOR_N * POOL_P) / (len(v) + PRIOR_N)
     return math.log(p / (1 - p))
 
 
