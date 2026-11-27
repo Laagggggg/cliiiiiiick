@@ -1,0 +1,91 @@
+film_id,title,url,publisher,source_type,language,stance,verified,domains,claim
+51,The Wailing,https://www.npr.org/2016/06/02/480437317/the-wailing-draws-from-all-over-but-struggles-to-find-its-way,NPR,review,en,mixed,snippet,N;A,Atmospheric ride short on CGI; Na should have given more thought to the destination
+51,The Wailing,https://www.rogerebert.com/reviews/the-wailing-2016,RogerEbert.com,review,en,mixed,snippet,N;D,Can be very dumb; director's tendency to overdo things is a recurring problem
+51,The Wailing,https://www.filmcomment.com/film-week-wailing-na-hong-jin/,Film Comment,review,en,positive,snippet,D;S,At 156 minutes it barely flags and never loses its nerve
+51,The Wailing,https://www.slantmagazine.com/film/the-wailing/,Slant Magazine,review,en,positive,snippet,D;A;O,A work of thriller maximalism
+51,The Wailing,https://timeout.com/movies/the-wailing-1,Time Out,review,en,positive,snippet,F;A,Four-star review praising its mood and craft
+51,The Wailing,https://www.eyeforfilm.co.uk/review/the-wailing-2016-film-review-by-jennie-kermode,Eye For Film,review,en,mixed,snippet,N;A,Deeply flawed but compelling; less concerned with logic than with mood
+51,The Wailing,https://mubi.com/en/films/the-wailing/critics-reviews,MUBI (critic excerpts),review,en,mixed,snippet,N;S,Excerpts note the plot makes no logical sense while praising suspense; spell sometimes slips into tedium
+51,The Wailing,https://www.japantimes.co.jp/culture/2017/03/08/films/film-reviews/wailing-spine-chilling-every-possible-way,The Japan Times,review,en,positive,snippet,F;S,Spine-chilling in every possible way
+51,The Wailing,https://thetyee.ca/Culture/2016/06/18/Horror-Revealed-Hindsight/,The Tyee,essay,en,positive,snippet,O;N,A horror film best watched backwards; ending ties to Peter's denial and loss of faith
+51,The Wailing,https://www.horrorhomeroom.com/the-wailing/,Horror Homeroom,essay,en,positive,snippet,O;N,Makes faith and suspicion uncannily alike; leaves characters and viewers paralyzed
+51,The Wailing,https://www.koreatimes.co.kr/amp/opinion/20250802/how-the-wailing-became-the-defining-korean-horror-movie,The Korea Times,retrospective,en,positive,snippet,O;P,Became the defining Korean horror film; a meditation on faith and the ambiguity of evil
+51,The Wailing,https://www.osen.co.kr/article/G1110412309,OSEN,review,ko,positive,snippet,O;N,Shows humans begin to doubt when facing what even a sixth sense cannot explain
+51,The Wailing,https://weekly.khan.co.kr/article/201605231607041,Weekly Kyunghyang,essay,ko,positive,snippet,A;F,The score drags the film down into the abyss
+51,The Wailing,https://news.tf.co.kr/read/ogmeta/1636915.htm,The Fact (TF),review,ko,positive,snippet,O;D,Meeting of the most Korean subject matter and genius director Na Hong-jin
+51,The Wailing,https://www.timeout.com/ko/movies/곡성,Time Out Korea,review,ko,positive,snippet,N;O,Shifts from whodunit thriller form into occult horror in its second half
+51,The Wailing,https://www.imdb.com:443/title/tt5215952/reviews,IMDb user reviews,audience,en,mixed,snippet,F;N,Users split between funny yet truly terrifying and more confusing than scary
+51,The Wailing,https://www.rottentomatoes.com/m/the_wailing,Rotten Tomatoes,audience,en,positive,snippet,N;F,Aggregator shows roughly 99% critic approval
+10,The Exorcist,https://www.rogerebert.com/reviews/the-exorcist-1973,Chicago Sun-Times / RogerEbert.com,review,en,positive,snippet,F;A,As escapism one of the most powerful films ever made; rarely do movies affect us so deeply
+10,The Exorcist,https://nofilmschool.com/what-makes-the-exorcist-scary,No Film School,essay,en,positive,snippet,F;O,Revisits Pauline Kael's scathing pan (too simple; church propaganda) to show how scary the film is
+10,The Exorcist,https://medium.com/cinemania/no-the-exorcist-is-not-the-greatest-horror-movie-of-all-time-fcc5b47bd4a4,Cinemania (Medium),essay,en,negative,snippet,F;O,One of cinema's most overrated films; not the greatest horror movie ever
+10,The Exorcist,https://loudandclearreviews.com/why-i-dont-get-the-exorcist-hype,Loud and Clear Reviews,essay,en,negative,snippet,S;F,Admires restraint but finds it not scary because it lacks suspense
+10,The Exorcist,https://www.movieforums.com/reviews/1100672-the_exorcist.html,MovieForums,audience,en,mixed,snippet,F;P,Very effective horror with great elements but a tad overrated; not the most frightening ever
+10,The Exorcist,https://www.filmstarts.de/kritiken/27765/kritik.html,FILMSTARTS,review,de,positive,snippet,D;S;O,A visual and film-historical masterpiece in staging and suspense; ambivalent message
+10,The Exorcist,https://www.moviezine.se/recensioner/ingen-vanlig-skrackis,MovieZine,review,sv,mixed,snippet,A;P,Editing and sound superb and music restraint smart; but the film has aged somewhat
+10,The Exorcist,https://deepfocusreview.com/definitives/the-exorcist,Deep Focus Review,essay,en,positive,snippet,D;O,Turns a thoughtful novel into an assaultive yet oddly spiritual experience
+10,The Exorcist,https://moriareviews.com/horror/exorcist-1973.htm,Moria Reviews,review,en,positive,snippet,O,As much about Catholicism and modern crisis of faith as about possession
+10,The Exorcist,https://www.avclub.com/for-all-its-blood-vomit-and-obscenities-the-exorcist-1838894063,The A.V. Club,essay,en,mixed,snippet,O;C,Blockbuster of traditional values that almost sneers at 60s politics; raw believable performances
+10,The Exorcist,https://www.theringer.com/movies/2023/10/5/23903327/the-exorcist-50th-anniversary,The Ringer,retrospective,en,positive,snippet,O;P,Perhaps the most influential American horror movie ever made
+10,The Exorcist,https://www.inverse.com/entertainment/the-exorcist-50-year-anniversary,Inverse,retrospective,en,positive,snippet,O;P,Reshaped horror so thoroughly that its exposition now seems absurd in later films
+10,The Exorcist,https://uk.news.yahoo.com/critic-notebook-william-friedkin-towering-025251859.html,Yahoo News (Critic's Notebook),retrospective,en,positive,snippet,D;P,Friedkin's towering film redefined horror and left an indelible cultural impression
+10,The Exorcist,https://rottentomatoes.com/m/exorcist,Rotten Tomatoes,audience,en,positive,snippet,F;P,Aggregator shows 78% critic score and 87% audience score
+2,Les Diaboliques,https://www.criterion.com/current/posts/1859-diabolique-murder-considered-as-one-of-the-fine-arts,The Criterion Collection (Terrence Rafferty),essay,en,positive,snippet,S;D,An almost perfect movie about a very nearly perfect murder; arguably Clouzot's peak
+2,Les Diaboliques,https://www.bfi.org.uk/film/93e2f8e4-a6c8-5018-8ef1-6b9a7ea11fc7/les-diaboliques,BFI,retrospective,en,positive,snippet,F;O,Cruel and terrifying murder story; among the darkest of French thrillers
+2,Les Diaboliques,https://www.lrb.co.uk/v33/n05/michael-wood/at-the-movies,London Review of Books (Michael Wood),essay,en,positive,snippet,S;N,One of the great murder movies
+2,Les Diaboliques,https://www.encyclopedia.com/movies/dictionaries-thesauruses-pictures-and-press-releases/les-diaboliques,Encyclopedia.com,essay,en,mixed,snippet,D;O,Not a masterpiece to rank with Le Corbeau or The Wages of Fear
+2,Les Diaboliques,https://www.franksmovielog.com/reviews/diabolique-1955/,Frank's Movie Log,review,en,mixed,snippet,N;P,Three of five; without the twist to distract the plot holes gape
+2,Les Diaboliques,https://www.framerated.co.uk/?p=11449,Framerated,review,en,mixed,snippet,N;P,Has undeniably dated though plot and twist still praised
+2,Les Diaboliques,https://filmblitz.org/?p=9082,Filmblitz,review,en,mixed,snippet,P;N,Knowing the twist works against the film on rewatch
+2,Les Diaboliques,https://www.rogerebert.com/chazs-blog/our-favorite-roger-reviews-diabolique,RogerEbert.com,review,en,positive,snippet,S;N,Keeps the audience guessing though the final scene is thoroughly implausible
+2,Les Diaboliques,https://www.tcm.com/articles/467334/the-critics-corner-diabolique,TCM,retrospective,en,positive,snippet,S;F,Contemporary critics praised suspense; tension and a touch of the macabre
+2,Les Diaboliques,https://www.salon.com/2000/08/31/diabolique/,Salon,review,en,positive,snippet,O;S,Criterion disc is the best way to see it; Hitchcock borrowed Clouzot's late-admission ploy
+2,Les Diaboliques,https://forum.dvdtalk.com/sitemap/t-561746.html,DVD Talk Forum,audience,en,mixed,snippet,P;S,Thread asks why it is so overrated; replies defend its classic status
+2,Les Diaboliques,https://rottentomatoes.com/m/1032980-diabolique,Rotten Tomatoes,audience,en,positive,snippet,N;S,Aggregator shows about 95% approval; consensus calls the twist brilliant
+38,The Orphanage,https://www.allmovie.com/movie/the-orphanage-vm2318011/review,AllMovie,review,en,positive,snippet,D;N,Assured debut that refreshes familiar ghost-story ingredients with skillful storytelling
+38,The Orphanage,https://www.austinchronicle.com/events/film/2007-12-28/the-orphanage,The Austin Chronicle,review,en,negative,snippet,O;D,No Devil's Backbone; lifts a sequence from The Omen almost shot for shot
+38,The Orphanage,https://blogs.baylor.edu/james_kendrick/?p=108,James Kendrick (Baylor blog),review,en,mixed,snippet,O;S,Highly derivative of better European art-horror yet works well enough
+38,The Orphanage,https://dennisschwartzreviews.com/orphanage/,Dennis Schwartz Reviews,review,en,negative,snippet,O;N,Grade C; a derivative psychological thriller
+38,The Orphanage,https://www.rogerebert.com/scanners/tiff-2007-casa-of-horrors,RogerEbert.com (Scanners),review,en,positive,snippet,D;O,Not a seamless masterpiece like Pan's Labyrinth but a strong dark film
+38,The Orphanage,https://www.empireonline.com/movies/reviews/orphanage-review/,Empire,review,en,positive,snippet,D;O,Built on solid genre foundations; del Toro's fingerprints visible throughout
+38,The Orphanage,https://www.gamesradar.com/the-orphanage-review,Total Film / GamesRadar,review,en,positive,snippet,F;S,A clutch-your-neighbour classic
+38,The Orphanage,https://salon.com/2007/12/28/orphanage,Salon,review,en,positive,snippet,A;O,Chilly thriller that stays with viewers; built on technical and thematic oppositions
+38,The Orphanage,https://www.deepfocusreview.com/reviews/the-orphanage/,Deep Focus Review,review,en,positive,snippet,S;F,Three stars; praises patience and dread
+38,The Orphanage,https://www.slantmagazine.com/film/the-orphanage/,Slant Magazine,review,en,mixed,snippet,O;N,Ed Gonzalez unimpressed with parts of the film
+38,The Orphanage,https://www.sensacine.com/peliculas/pelicula-128364/,SensaCine,review,es,negative,snippet,O,1.5 of 5; a remix of recent horror hits
+38,The Orphanage,https://www.ecartelera.com/noticias/el-orfanato-mas-lo-mismo-521/,eCartelera,review,es,negative,snippet,O;D,More of the same; comparison with The Others inevitable; lacks personality
+38,The Orphanage,https://www.espinof.com/criticas/el-orfanato-buen-cine-comercial-espanol/amp,Espinof,review,es,positive,snippet,D;O,Good and very commercial Spanish cinema; Bayona dares with genre
+38,The Orphanage,https://www.letemps.ch/culture/cinema-mercredi-laura-fantomes,Le Temps,review,fr,positive,snippet,A;F,Seductive and morbid; confirms Spanish fantastic breakthrough despite cheap shock cuts
+38,The Orphanage,https://ddd.uab.cat/pub/brumal/brumal_a2019v7n2/brumal_a2019v7n2p179.pdf,Brumal (UAB),academic,es,positive,snippet,O;C,Analyzes maternal-filial bonds and monstrous children in Bayona and del Toro films
+38,The Orphanage,https://www.ecartelera.com/peliculas/el-orfanato/criticas/21163/,eCartelera user review,audience,es,positive,snippet,N;P,Great film that nobody could fully understand
+38,The Orphanage,https://www.timeout.com/movies/the-orphanage,Time Out (100 best horror films),poll_list,en,positive,snippet,F;P,Included in Time Out's 100 best horror films with five-star rating
+48,Green Room,https://www.npr.org/2016/04/14/473806174/green-room-a-choreographed-thriller-with-a-spontaneous-beat,NPR,review,en,positive,snippet,S;D,Choreographed thriller whose visceral in-the-moment jolts channel the punk spirit
+48,Green Room,https://time.com/4295228/green-room-movie-review/,TIME,review,en,negative,snippet,S;O,Too nasty to be pleasurably tense; gloomy tone undercuts it
+48,Green Room,https://www.rogerebert.com/festivals-and-awards/tiff-2015-green-room,RogerEbert.com,review,en,positive,snippet,S;D,Fantastically entertaining
+48,Green Room,https://dallas.culturemap.com/04-29-16-green-room-movie-review,CultureMap Dallas,review,en,mixed,snippet,N;S,Falls short of potential through questionable storytelling; sacrifices suspense for gore
+48,Green Room,https://www.gamesradar.com/green-room-reaction-cannes-2015,GamesRadar,review,en,mixed,snippet,S;D,Does not quite live up to the hype that preceded it
+48,Green Room,https://www.arkansasonline.com/news/2016/apr/29/oh-the-brutality-20160429/,Arkansas Democrat-Gazette,review,en,mixed,snippet,O;C,Not as emotionally arresting or thoughtful as Blue Ruin
+48,Green Room,https://www.slantmagazine.com/film/green-room/,Slant Magazine,review,en,mixed,snippet,O;N,Bigotry plays little direct role in the corruption that drives the plot
+48,Green Room,https://modernhorrors.com/?p=11349,Modern Horrors,review,en,positive,snippet,F;O,Brutal and more nihilistic than Blue Ruin yet a hell of a lot of fun
+48,Green Room,https://www.filminquiry.com/green-room-2015-review,Film Inquiry,review,en,positive,snippet,O;S,Gloriously unpredictable and unique thriller despite seeming needlessly nihilistic
+48,Green Room,https://theartsdesk.com/node/77633,The Arts Desk,review,en,positive,snippet,S;D,A stylish intelligent thrill-ride of slow burns and racing danger
+48,Green Room,https://www.inverse.com/entertainment/green-room-10-year-anniversary,Inverse,retrospective,en,positive,snippet,C;P,Yelchin's turn is one of his finest and the beating heart of the film
+48,Green Room,https://www.theringer.com/2016/06/20/movies/anton-yelchin-in-green-room-2a12c90e0940,The Ringer,retrospective,en,positive,snippet,C,Remembers Yelchin's excellent performance; cast play their instruments for real
+48,Green Room,https://www.pajiba.com/film_reviews/green-room-is-undoubtedly-one-of-the-best-most-relevant-films-of-the-21st-century.php,Pajiba,essay,en,positive,snippet,O;P,One of the best and most relevant films of the 21st century
+48,Green Room,https://forum.dvdtalk.com/dvd-reviews-recommendations/637479-green-room-reviews-discussion-2016-horror-challenge-day-14-a.html,DVD Talk Forum,audience,en,positive,snippet,C;S,Posters call it a favorite of the year; one disappointed by inaccurate details
+71,Peeping Tom,https://www.rogerebert.com/reviews/great-movie-peeping-tom-1960,RogerEbert.com (Great Movies),essay,en,positive,snippet,O;D,Implicates the audience in the voyeurism of its title character
+71,Peeping Tom,https://www.criterion.com/current/posts/8473-peeping-tom-he-has-his-father-s-eyes,The Criterion Collection,essay,en,positive,snippet,O;P,Negative reviews doomed it for years; industry was already hostile to Powell
+71,Peeping Tom,https://www.criterion.com/current/posts/65,The Criterion Collection,essay,en,positive,snippet,O;D,Recognized as one of British cinema's most interesting films and great films about cinema
+71,Peeping Tom,https://powell-pressburger.org/Reviews/60_PT/Killers/index.html,powell-pressburger.org (1960 review archive),review,en,negative,snippet,O;F,Archive of 1960 pans; Derek Hill urged flushing it down the nearest sewer
+71,Peeping Tom,https://www.britannica.com/topic/Peeping-Tom-film-by-Powell,Britannica,retrospective,en,positive,snippet,O;P,Outcry derailed Powell's career but film later came to be considered a classic
+71,Peeping Tom,https://www.gamesradar.com/peeping-tom-1-review/,Total Film / GamesRadar,review,en,positive,snippet,D;O,An undisputed British masterpiece
+71,Peeping Tom,https://www.sbs.com.au/whats-on/article/peeping-tom-review/1iq7n0tao,SBS,review,en,positive,snippet,O;D,A more serious work than Psycho
+71,Peeping Tom,https://www.sensesofcinema.com/2018/cteq/peeping-tom/,Senses of Cinema,essay,en,positive,snippet,O;A,Goes further than Psycho by implicating director and spectator; camera as crucial prop
+71,Peeping Tom,https://muse.jhu.edu/article/7957/summary,Camera Obscura (Elena del Rio),academic,en,positive,snippet,O,Phenomenological reading of the sensual and bodily basis of voyeurism
+71,Peeping Tom,https://www.miaminewtimes.com/arts-culture/somebodys-watching-you-6365050/,Miami New Times,review,en,mixed,snippet,A;C,Dated; stagey and often stilted
+71,Peeping Tom,https://www.movietickets.com/movie/peeping-tom/6b1cbd81-2ce9-3937-a5a7-4c8168471a5d/reviews/audience,MovieTickets audience reviews,audience,en,mixed,snippet,O;P,User notes dated attitudes toward nudity and violence against women
+71,Peeping Tom,https://divertissements.orange.fr/cinema-series/toutes-les-actus-cinema/le-seul-moyen-efficace-de-se-debarrasser-de-ce-film-serait-de-le-precipiter-dans-les-egouts-classe-x-a-sa-sortie-ce-chef-d-oeuvre-sorti-il-y-a-65-ans-a-detruit-la-carriere-de-son-realisateur-CNT000002iWgcg.html,Orange Divertissements,retrospective,fr,positive,snippet,O;P,X-rated masterpiece whose scandal destroyed Powell's career; later revived by Scorsese
+71,Peeping Tom,https://www.timeout.com/fr/cinema/le-voyeur,Time Out Paris,review,fr,positive,snippet,O,Released the same year as Psycho; marked a halt to Powell's career
+71,Peeping Tom,https://rottentomatoes.com/m/peeping_tom_1960,Rotten Tomatoes,audience,en,positive,snippet,A;F,Critics consensus calls it elegant and disturbing
+71,Peeping Tom,https://www.scotsman.com/arts-and-culture/peeping-tom-so-startling-its-early-audiences-it-was-nearly-buried-1696079,The Scotsman,retrospective,en,positive,snippet,O;P,So startling to early audiences that it was nearly buried
+71,Peeping Tom,https://floodmagazine.com/162920/peeping-tom-criterion-essay/,FLOOD Magazine,essay,en,positive,snippet,O;P,The masterpiece that killed Michael Powell's career

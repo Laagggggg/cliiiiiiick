@@ -1,0 +1,70 @@
+film_id,title,url,publisher,source_type,language,stance,verified,domains,claim
+14,Jaws,https://www.rogerebert.com/reviews/jaws-1975,RogerEbert.com (Chicago Sun-Times),review,en,positive,snippet,S;F;C;D,One of the most effective thrillers ever made; characters feel like real people
+14,Jaws,https://www.rogerebert.com/reviews/great-movie-jaws-1975,RogerEbert.com,essay,en,positive,snippet,D;O;P,Great Movie essay; the film made Spielberg a major director
+14,Jaws,https://gamesradar.com/jaws-overrated-just-me,GamesRadar,essay,en,mixed,snippet,N;C,A very good killer shark film but the adoration it receives is questioned
+14,Jaws,https://www.tcm.com/articles/615783/critics-corner-jaws,TCM,retrospective,en,mixed,snippet,S;D;O,1975 critics split; Canby called it fun nonsense; Champlin called it coarse and exploitive
+14,Jaws,https://thedailybeast.com/jaws-anniversary-newsweeks-1975-review,The Daily Beast (Newsweek 1975 review),review,en,mixed,snippet,F;O,Lukewarm 1975 Newsweek take; a classic only as all terrifying movies good or bad become classics
+14,Jaws,https://www.scientificamerican.com/article/the-applause-for-jaws-despite-flaws/,Scientific American,essay,en,mixed,snippet,O,Applauds the film despite flaws in its portrayal of sharks
+14,Jaws,https://criticker.com/film/Jaws,Criticker,audience,en,mixed,snippet,S;P,Some users find the renowned masterpiece a bore or merely passable
+14,Jaws,https://decine21.com//Peliculas/Tiburon-7198,Decine21,review,es,positive,snippet,S;A,8/10; praises Spielberg's pacing and Williams's score
+14,Jaws,https://www.elindependiente.com/tendencias/cine/2025/06/20/tiburon-obra-maestra-spielberg-genero-infeccioso/,El Independiente,retrospective,es,positive,snippet,D;O,Spielberg masterpiece that spawned an infectious genre
+14,Jaws,https://es.digitaltrends.com/entretenimiento/tiburon-cumple-50-anos-y-nunca-mas-veremos-una-joya-asi-en-el-cine/,Digital Trends Español,retrospective,es,positive,snippet,O;P,At 50 an unrepeatable gem; the world's first summer blockbuster
+14,Jaws,https://www.rionegro.com.ar/cultura/tiburon-cumple-50-anos-la-historia-del-filme-que-cambio-hollywood-para-siempre/?amp=1,Río Negro,retrospective,es,positive,snippet,F;D,Shark's visual absence creates greater menace and terror; changed Hollywood
+14,Jaws,https://reverseshot.org/archive/entry/1671/jaws,Reverse Shot,essay,en,positive,snippet,O;D,Its own animal; unique and unrepeatable
+14,Jaws,https://www.ebsco.com/articles/film/f8aaaabc-f7e8-5aff-9bf1-276821dc453d/jaws,Sight and Sound (via EBSCO),essay,en,positive,snippet,F;O,Reshaped cinema commercially and artistically by blending fear and pleasure to evoke awe
+14,Jaws,https://www.deepfocusreview.com/?p=3860,Deep Focus Review,essay,en,positive,snippet,O;N,Definitives entry reading the film as Spielberg's update of Moby-Dick
+14,Jaws,https://www.bfi.org.uk/film/98b20662-5754-5b8a-8e69-38fbec0d85c2/jaws,BFI,retrospective,en,positive,snippet,O;P,Laid the template for the modern summer blockbuster
+14,Jaws,https://www.joblo.com/jaws-50th-anniversary-review/,JoBlo,retrospective,en,positive,snippet,P,50th anniversary review; still one of the greatest films and as impactful as on release
+14,Jaws,https://www.saturdayeveningpost.com/2025/08/review-jaws-1975-movies-for-the-rest-of-us-with-bill-newcott/,Saturday Evening Post,retrospective,en,positive,snippet,O;P,Box office and critical hit whose influence shapes Hollywood tentpole scheduling
+14,Jaws,https://gulfnews.com/entertainment/50-years-later-jaws-still-bites-harder-than-any-modern-hollywood-blockbuster-1.500169404,Gulf News,retrospective,en,positive,snippet,P;S,50 years later still bites harder than any modern blockbuster
+14,Jaws,https://legacy.prod.metacritic.com/movie/jaws/critic-reviews,Metacritic,poll_list,en,positive,snippet,S;D,Metascore 87; 19 positive and 2 mixed reviews; none negative
+14,Jaws,https://mubi.com/en/us/films/jaws,MUBI,audience,en,positive,snippet,P,Audience average 7.7/10 from over 14000 ratings
+8,Rosemary's Baby,https://www.rogerebert.com/reviews/rosemarys-baby-1968,RogerEbert.com (Chicago Sun-Times),review,en,positive,snippet,D;C;S,Much more than a suspense story; Polanski's control and the performances hold the viewer
+8,Rosemary's Baby,https://www.criterion.com/current/posts/2535-rosemary-s-baby-it-s-alive,Criterion Collection,essay,en,positive,snippet,D;O,Helped open the New Hollywood era; newcomer Polanski had a strong ear for dialogue
+8,Rosemary's Baby,https://www.bfi.org.uk/film/79017537-a862-5062-a79d-3a847de92251/rosemarys-baby,BFI,retrospective,en,positive,snippet,C;S,Taut psychological thriller anchored by a strong Mia Farrow performance
+8,Rosemary's Baby,https://www.britannica.com/topic/Rosemarys-Baby-film-1968,Encyclopaedia Britannica,essay,en,positive,snippet,F;O,Landmark of horror favoring psychological tension and unseen horrors over cheap scares
+8,Rosemary's Baby,https://www.tcm.com/articles/89031/rosemarys-baby,TCM,retrospective,en,positive,snippet,O;P,Still the best movie in the satanic pregnancy subgenre
+8,Rosemary's Baby,https://rottentomatoes.com/m/rosemarys_baby,Rotten Tomatoes,poll_list,en,positive,snippet,N;C,Critics largely positive though Judith Crist faulted the script for sacrificing character for effect
+8,Rosemary's Baby,https://www.colesmithey.com/?p=700,Cole Smithey,review,en,positive,snippet,A;D,Criterion edition review praising score and cinematography; second of Polanski's apartment trilogy
+8,Rosemary's Baby,https://www.thecrimson.com/article/1968/7/1/rosemarys-baby-pevery-time-roman-polanski/,The Harvard Crimson,review,en,negative,snippet,N;D,1968 pan; a mediocre melodrama showing Polanski slipping into sloppy suspense exercises
+8,Rosemary's Baby,https://cccmovies.blogspot.com/2021/10/rosemarys-baby-1968-review.html,CCC Movies (blog),review,en,mixed,snippet,P,A little overrated; has not aged as well as other horror classics of the period
+8,Rosemary's Baby,https://boards.straightdope.com/t/rosemarys-baby-just-saw-for-first-time/503606,Straight Dope Message Board,audience,en,negative,snippet,S,First-time viewer found it long and boring
+8,Rosemary's Baby,https://www.commonsensemedia.org/movie-reviews/rosemarys-baby,Common Sense Media,audience,en,mixed,snippet,S;P,Some viewers admire the slow artful build while others find it disappointing or boring
+8,Rosemary's Baby,https://www.erudit.org/en/journals/sequences/2003-n227-sequences1100812/48283ac.pdf,Séquences (Érudit),retrospective,fr,positive,snippet,D,Great public and critical success later overshadowed by the Tate murder and Polanski's scrutiny
+9,Don't Look Now,https://www.rogerebert.com/reviews/great-movie-dont-look-now-1974,RogerEbert.com,essay,en,positive,snippet,N;O,Great Movie; the film hammers down a rational man's skepticism and destroys him
+9,Don't Look Now,https://www.criterion.com/current/posts/3460-dont-look-now-seeing-red,Criterion Collection,essay,en,positive,snippet,A;D,Roeg's mastery of pure cinema; astounding connections made by the simple act of a cut
+9,Don't Look Now,https://www.bfi.org.uk/film/8c6c178c-b903-5e2b-b480-d43a6b21f5b4/dont-look-now,BFI,retrospective,en,positive,snippet,C;O,Acute study of grief combined with a supernaturally charged thriller plot
+9,Don't Look Now,https://www.bfi.org.uk/features/nicolas-roeg-seven-great-moments,BFI,essay,en,positive,snippet,D;A,Roeg's 1973 masterpiece exemplifying his technique of fragmentation
+9,Don't Look Now,https://lwlies.com/reviews/dont-look-now/,Little White Lies,review,en,mixed,snippet,N;A,Opening six minutes perfect; latter half suffers narrative flatulence
+9,Don't Look Now,https://mubi.com/en/films/dont-look-now/critics-reviews,MUBI,poll_list,en,positive,snippet,O;F,Most successful du Maurier adaptation; chilling horror and portrait of grief
+9,Don't Look Now,https://www.eyeforfilm.co.uk/review/dont-look-now-film-review-by-james-benefield,Eye For Film,review,en,positive,snippet,C,Praises two excellent central performances
+9,Don't Look Now,https://time.com/archive/6842147/cinema-second-sight,Time,review,en,positive,snippet,O;N,1973 review; rich complex and subtle with what most supernatural films lack
+9,Don't Look Now,https://www.reelviews.net/reelviews/don-t-look-now,ReelViews,review,en,positive,snippet,P,Critics who dismissed it in 1973 revised; now ranked among best UK productions
+9,Don't Look Now,https://intofilm.org/films/reviews/720403,Into Film,audience,en,negative,snippet,S;F,Boring monotony void of real tension smothers any chance of a scare
+9,Don't Look Now,https://www.rottentomatoes.com/m/dont_look_now,Rotten Tomatoes,audience,en,mixed,snippet,S;P,Critics praise patient suspense; some users call it overrated with slow build and no payoff
+9,Don't Look Now,https://www.avcesar.com/critique/ne-vous-retournez-pas-6496,AVC César,review,fr,positive,snippet,D;F,10/10; a masterpiece of genre cinema
+9,Don't Look Now,https://www.scifi-universe.com/actualites/16621/c-est-quoi-ce-truc-ne-vous-retournez-pas,SciFi-Universe,retrospective,fr,positive,snippet,A;F,Not explosive but a major 20th century masterpiece designed to unsettle
+9,Don't Look Now,https://www.millenium.org/news/408049.html,Millenium,news,fr,positive,snippet,O;P,Revolutionized the genre; Ebert disliked the ending at first then changed his mind
+9,Don't Look Now,https://www.filmstarts.de/kritiken/15405/userkritiken/,Filmstarts,audience,de,mixed,snippet,N;A,German users praise oppressive dreamlike Venice; some call it boring and illogical
+28,Ringu,https://rottentomatoes.com/m/ringu,Rotten Tomatoes,poll_list,en,positive,snippet,F;O,Combines supernatural with anxieties about modern technology in a truly frightening way
+28,Ringu,https://moriareviews.com/horror/ring-1998-ringu.htm,Moria,review,en,mixed,snippet,N;A,3/5; crude shock effects; idea tails off into routine paranormal mystery
+28,Ringu,https://www.screendaily.com/ring-1998/5098302.article,Screen Daily,review,en,positive,snippet,F,One of the most terrifying movies of all time
+28,Ringu,https://fictionmachine.com/2024/08/25/review-ring-1998/,FictionMachine,retrospective,en,positive,snippet,P;O,Decades on remains one of the great works of horror cinema
+28,Ringu,https://asianmoviepulse.com/?p=40961,Asian Movie Pulse,essay,en,positive,snippet,D;O,Director at an early peak; goes far beyond its narrative foundation
+28,Ringu,https://pastemagazine.com/movies/horror-movies/best-horror-movie-of-1998-ringu-the-ring-japan,Paste,poll_list,en,positive,snippet,S;F,Best horror of 1998; slow-burn subtlety shattered by effective catharsis
+28,Ringu,https://www.framerated.co.uk/?p=53780,Frame Rated,review,en,positive,snippet,A,3.5/5; climax turning a TV screen into a window to death stands out
+28,Ringu,https://mubi.com/en/films/ringu/critics-reviews,MUBI,poll_list,en,positive,snippet,O,Called the most influential film of the late 1990s
+28,Ringu,https://criterionchannel.com/videos/ring,Criterion Channel,retrospective,en,positive,snippet,O,Launched the craze for J-horror in the West
+28,Ringu,https://www.allcinema.net/cinema/87884,allcinema,audience,ja,mixed,snippet,N;C,User score 6.3/10; simplified story strengthened character relationships
+28,Ringu,https://realsound.jp/movie/2018/02/post-153973.html,Real Sound,essay,ja,positive,snippet,O;P,Became a horror film that remains in film history and sparked the J-horror boom
+28,Ringu,https://gnovisjournal.georgetown.edu/journal/it-came-east-japanese-horror-cinema-age-globalization/,Gnovis (Georgetown),academic,en,positive,snippet,O,Ringu and its remake as case study tying J-horror to new media and globalization
+28,Ringu,https://japanesestudies.org.uk/discussionpapers/2006/Balmain.html,Electronic Journal of Contemporary Japanese Studies,academic,en,positive,snippet,A;O,Reads Ring trilogy mise-en-scene through despair emptiness and isolation
+29,Audition,https://www.slantmagazine.com/film/audition/,Slant Magazine,review,en,positive,snippet,S;D,4/4; a slow-burning horror
+29,Audition,https://www.slantmagazine.com/film/audition-review-miike-takashi/,Slant Magazine,retrospective,en,positive,snippet,F;O,Most visceral evocative horror since Texas Chainsaw Massacre; still disturbing
+29,Audition,https://www.moriareviews.com/horror/audition-1999-odishon.htm,Moria,review,en,positive,snippet,F;N,5 stars; gentle love story turns into extreme on-screen sadism
+29,Audition,https://www.flickeringmyth.com/2016/02/blu-ray-review-audition-1999,Flickering Myth,review,en,positive,snippet,F,4-star Blu-ray review
+29,Audition,https://rottentomatoes.com/m/audition_1999,Rotten Tomatoes,poll_list,en,positive,snippet,F,81% Tomatometer from 81 reviews
+29,Audition,https://www.deepfocusreview.com/reviews/audition,Deep Focus Review,essay,en,positive,snippet,O,Torture scenes invite reading for commentary on gender politics and cultural identity
+29,Audition,https://imdb.com/news/ni64405392,IMDb,essay,en,positive,snippet,C;D,Established Miike in horror and Eihi Shiina as a priestess of the grotesque
+29,Audition,https://mubi.com/en/us/films/audition,MUBI,audience,en,positive,snippet,P,Audience average 7.6/10 from about 8000 ratings
+29,Audition,https://movie.jorudan.co.jp/film/32072/,Jorudan Movie,news,ja,positive,snippet,O,Won FIPRESCI and Dutch critics awards at Rotterdam
