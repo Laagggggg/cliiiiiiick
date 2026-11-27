@@ -86,3 +86,40 @@ film_id,title,url,publisher,source_type,language,stance,verified,domains,claim
 35,The Descent (UK cut),https://www.joblo.com/the-descent-wtf/,JoBlo,retrospective,en,positive,snippet,P;D,WTF Happened retrospective on making and legacy of the film
 35,The Descent (UK cut),https://cinematerial.com/movies/the-descent-i435625/reviews,Cinematerial,poll_list,en,positive,snippet,S;F,Aggregated critics score 85/100; sustains intensity most horror can't
 35,The Descent (UK cut),https://www.allmovie.com/movie/the-descent-vm2073597/review,AllMovie,review,en,positive,snippet,F;N,A terrifying journey into madness
+39,REC,https://www.fangoria.com/original/review-rec/,Fangoria,review,en,positive,snippet,S;F;D,Absolute must-see; merciless run of in-your-face jolts with you-are-there terror
+39,REC,https://www.flickeringmyth.com/2018/10/october-horrors-2018-day-12-rec-2007,Flickering Myth,review,en,positive,snippet,A;F,One of the greatest found-footage horrors; disorienting camera puts viewer in the thick of it
+39,REC,https://deepfocusreview.com/reviews/rec/,Deep Focus Review,review,en,mixed,snippet,A;C;N,3/4; incoherent shaky-cam moves thin characters; ending unsatisfying dramatically yet still frightens
+39,REC,https://www.rottentomatoes.com/m/10009132-rec,Rotten Tomatoes,poll_list,en,positive,snippet,S;O,Consensus: proves found footage still delivers sparse economic horror
+39,REC,https://www.timeout.com/movies/rec,Time Out,review,en,positive,snippet,F;S,4/5; more focused and far scarier than Cloverfield or Diary of the Dead
+39,REC,https://videolibrarian.com/reviews/film/rec,Video Librarian,review,en,negative,snippet,A;O,Chaotic camerawork induces more headaches than terror; core ideas hardly original
+39,REC,https://www.ecartelera.com/noticias/rec-no-apta-cardiacos-569/,eCartelera,review,es,mixed,snippet,S;F,Tense second half and a milestone for Spanish horror but only scary in isolated moments
+39,REC,https://www.sensacine.com/peliculas/pelicula-130296/,SensaCine,review,es,positive,snippet,F;P,4/5; live-and-direct terror that shaped recent Spanish cinema
+39,REC,https://www.ecartelera.com/noticias/claves-exito-rec-42468/,eCartelera,retrospective,es,positive,snippet,O;P,Retrospective on the keys to the film's success and influence
+39,REC,https://www.sensacine.com/peliculas/pelicula-130296/criticas-espectadores/,SensaCine,audience,es,positive,snippet,F;P,Spanish spectator reviews page for the film
+39,REC,https://www.criterionchannel.com/2000s-horror/videos/rec,Criterion Channel,poll_list,en,positive,snippet,F;P,Programmed in 2000s horror series as perhaps the scariest found-footage film ever
+39,REC,https://erevistas.publicaciones.uah.es/ojs/index.php/pasavento/article/view/v12-n2-ontoria,Pasavento (Universidad de Alcalá),academic,es,positive,snippet,O;A,Ontoria Peña links Tesis and REC through cinematic metadiscourse and found-footage form
+39,REC,https://reframe.sussex.ac.uk/mediatico/?p=1165,Mediático (University of Sussex),essay,en,positive,snippet,A;O,Essay on found footage and film form in Spanish gothic and horror
+39,REC,https://researchportal.uc3m.es/display/act556265,Studies in European Cinema (UC3M),academic,en,positive,snippet,O;A,REC and beyond: digital technology and transnationalization of Spanish horror
+39,REC,https://revistas.unisinos.br/index.php/fronteiras/article/download/fem.2017.191.02/5912/49906,Fronteiras (Unisinos),academic,pt,positive,snippet,A;D,Praise of imperfection: diegetic camera blends documentary and fiction
+39,REC,https://www.adorocinema.com/noticias/filmes/noticia-163010/,AdoroCinema,news,pt,positive,snippet,F,One of the scariest Spanish films in recent times; 89% on Rotten Tomatoes
+69,The Haunting,https://www.hollywoodreporter.com/review/haunting-review-1963-movie-1133377,The Hollywood Reporter,review,en,positive,snippet,D;A,1963 review: sophisticated ghost yarn elevated by top talent
+69,The Haunting,https://variety.com/1962/film/reviews/the-haunting-1200420301,Variety,review,en,mixed,snippet,D;N,Wise's artful strokes not enough to override major shortcomings of Gidding's screenplay
+69,The Haunting,https://empireonline.com/movies/empire-essay-haunting/review,Empire,essay,en,positive,snippet,F;C,Among the most purely terrifying ghost stories; a character study before a horror movie
+69,The Haunting,https://www.rottentomatoes.com/m/1009277_haunting,Rotten Tomatoes,poll_list,en,positive,snippet,F;P,87% critics from 46 reviews; 82% audience Popcornmeter
+69,The Haunting,https://www.britannica.com/topic/The-Haunting-film-1963,Britannica,retrospective,en,positive,snippet,P,Cult classic considered among the best haunted-house films
+69,The Haunting,https://theasc.com/article/flashback-the-haunting-1963/,American Society of Cinematographers,essay,en,positive,snippet,A;D,Elegant chills: Wise strands characters in odd-shaped rooms via widescreen black-and-white
+69,The Haunting,https://www.tcm.com/articles/419/the-haunting-1963,TCM,retrospective,en,positive,snippet,D;P,Retrospective article on the making and legacy of Wise's ghost story
+69,The Haunting,https://www.imdb.com/review/rw1461439/,IMDb,audience,en,negative,snippet,F;P,User review: so-called horror classic proved quite underwhelming
+69,The Haunting,https://filmcomment.com/blog/queer-now-1963,Film Comment,essay,en,mixed,snippet,C;O,Wise less cagey about Theo than Jackson yet opening up makes her more reductive
+69,The Haunting,https://humanities.uci.edu/sites/default/files/2025-04/Fei%20Yang_The%20Spectral%20and%20The%20Figure%20of%20the%20Lesbian%20in%20Robert%20Wise%27s%20The%20Haunting.pdf,UC Irvine Humanities,academic,en,positive,snippet,O;C,Reads Eleanor as latent lesbian; homosociality as Cold War displacement of desire
+69,The Haunting,https://www.dreadcentral.com/editorials/455201/and-we-who-walk-here-walk-alone-the-60-year-queer-gothic-legacy-of-the-haunting/,Dread Central,essay,en,positive,snippet,O;P,Sixty-year queer gothic legacy of the film
+69,The Haunting,https://queerty.com/this-frightening-haunted-house-classic-features-one-of-horrors-earliest-queer-characters-20241005,Queerty,essay,en,positive,snippet,O;C,Master class in reading between the lines; opened without acclaim and Jackson condemned it
+69,The Haunting,https://thepinknews.com/2021/10/30/the-haunting-lesbian-theodora-claire-bloom/,PinkNews,essay,en,positive,snippet,O;C,Broke the mould by putting queerness front and centre via Theodora
+69,The Haunting,https://www.syfy.com/syfy-wire/the-lasting-importance-of-haunting-of-hill-houses-theodora,SYFY Wire,essay,en,mixed,snippet,C;O,Film makes Theo more jealous and Nell less caring than the novel
+69,The Haunting,https://www.timeout.com/fr/cinema/la-maison-du-diable,Time Out Paris,review,fr,positive,snippet,F;P,Quintessential haunted-house film; Scorsese deemed it the scariest ever made
+69,The Haunting,https://www.allocine.fr/film/fichefilm_gen_cfilm=10433.html,AlloCiné,audience,fr,positive,snippet,F;A,Relies on atmosphere not effects; no monsters yet unsettling
+69,The Haunting,https://www.scifi-universe.com/films/749/la-maison-du-diable,SciFi-Universe,review,fr,positive,snippet,F;O,Built on suggestion and atmosphere; a genre model often imitated rarely equalled
+69,The Haunting,https://www.senscritique.com/film/la_maison_du_diable/critique/212978960,SensCritique,audience,fr,positive,snippet,F;D,9/10; Wise knows crude tricks are unnecessary to create fear
+69,The Haunting,https://www.tapatalk.com/groups/monsterkidclassichorrorforum/the-haunting-1963-t13562-s120.html,Monster Kid Classic Horror Forum,audience,en,mixed,snippet,A;P,Forum thread debating its merits; one poster argues black-and-white hurt it
+69,The Haunting,https://mubi.com/films/the-haunting,MUBI,audience,en,positive,snippet,P,Audience rating 7.7/10 from 1493 ratings
+69,The Haunting,https://www.spookyisles.com/?p=1934,Spooky Isles,review,en,positive,snippet,C;N;F,Atmospheric clever character-driven piece of work

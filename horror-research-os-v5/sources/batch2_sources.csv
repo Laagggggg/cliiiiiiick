@@ -1,0 +1,114 @@
+film_id,title,url,publisher,source_type,language,stance,verified,domains,claim
+18,Alien,https://www.bfi.org.uk/sight-and-sound/reviews/alien-archive-review-spectacularly-british-xenophobia,BFI Sight and Sound,review,en,mixed,snippet,N;D;O,1979 Strick review reads it as British invasion nightmare; monster-hunt plot thin but Scott disguises it
+18,Alien,https://www.deepfocusreview.com/definitives/alien,Deep Focus Review,retrospective,en,positive,snippet,S;D;O,Visionary and terrifying; suspense built by controlled intensification of anxiety; launched a subgenre
+18,Alien,https://moriareviews.com/sciencefiction/alien-1979.htm,Moria Reviews,review,en,positive,snippet,D;A,Scott's direction makes it work; ship design is superb junk fetishism; Giger gives Freudian subtext
+18,Alien,https://allmovie.com/movie/alien-vm982759584/review,AllMovie,review,en,positive,snippet,F;O,One of the more thoughtful yet utterly terrifying horror films of the 1970s
+18,Alien,https://www.tcm.com/articles/276997/alien,TCM,retrospective,en,positive,snippet,C;D,First box-office hit for Scott and made a star of Sigourney Weaver
+18,Alien,https://bloody-disgusting.com/news/3437665/critics-werent-kind-alien-back-1979/,Bloody Disgusting,news,en,mixed,snippet,N;O,Documents 1979 pans; one critic found it as hard to sit through as a Latin Black Mass
+18,Alien,https://digital.bentley.umich.edu/midaily/mdp.39015071754555/638,The Michigan Daily (1979),review,en,positive,snippet,N;D,Contemporary 1979 piece rebuts Frank Rich's slashing Time pan as mostly wrong
+18,Alien,https://www.joblo.com/alien-flashback-alien/,JoBlo,retrospective,en,positive,snippet,P;O,Well received but only later reassessed as a classic; some original reviews very negative
+18,Alien,https://www.scifi-universe.com/critiques/1488/alien,Scifi-Universe,review,fr,positive,snippet,D;S,Chef-d'oeuvre of Scott at his peak; anguished climax never equalled
+18,Alien,https://www.cineserie.com/news/cinema/alien-45-ans-saga-horrifique-culte-7610240/amp/,Cineserie,retrospective,fr,positive,snippet,F;O;P,At 45 years a terrifying film that changed horror cinema forever
+18,Alien,https://www.filmstarts.de/kritiken/62.html,Filmstarts,review,de,positive,snippet,O;D,Top 5/5 rating; one of the greatest sci-fi classics blending genres into a new tone
+18,Alien,https://www.filmstarts.de/kritiken/62/userkritiken/,Filmstarts (user reviews),audience,de,positive,snippet,P,German users average 4.6/5 across about 2500 ratings
+18,Alien,https://www.bfi.org.uk/features/alien-40-ridley-scott-sigourney-weaver,BFI,essay,en,positive,snippet,O;A,At 40 reads as workers'-rights parable; Giger's biomechanical bone-and-metal designs evoke Cronenberg
+18,Alien,https://www.bfi.org.uk/features/why-i-love-alien,BFI,essay,en,positive,snippet,F;O,Personal appreciation; chest-burster spawned endless readings incl. childbirth allegory
+18,Alien,https://www.rogerebert.com/reviews/alien-2009,RogerEbert.com,retrospective,en,positive,snippet,D;S;P,30th-anniversary revival piece treats it as a Great Movie of patient dread
+55,Hereditary,https://www.rollingstone.com/movies/reviews/hereditary-movie-review-scariest-movie-of-2018-w521098,Rolling Stone,review,en,positive,snippet,F;C;N,Scariest movie of 2018; award-caliber debut; family is Aster's core subject; Collette at her peak
+55,Hereditary,https://www.rogerebert.com/festivals/sundance-2018-hereditary,RogerEbert.com,review,en,positive,snippet,C;N,Grows from relatable grief and resentment into nightmare; lives up to Sundance hype
+55,Hereditary,https://www.nme.com/reviews/hereditary-film-review-2336995,NME,review,en,positive,snippet,F;D,Absurdly accomplished debut; best horror of the year though rhythms unusual
+55,Hereditary,https://theglobeandmail.com/arts/film/reviews/article-review-hereditary-delivers-all-consuming-terror/,The Globe and Mail,review,en,positive,snippet,F;N,Delivers all-consuming terror; a horror film that is also a family film
+55,Hereditary,https://www.denofgeek.com/us/movies/hereditary/274041/hereditary-review-a-modern-horror-movie-masterpiece,Den of Geek,review,en,positive,snippet,C;F,Modern horror masterpiece; Toni Collette's performance central; 4.5/5
+55,Hereditary,https://www.theringer.com/movies/2018/6/7/17435956/hereditary-horror-review,The Ringer,review,en,mixed,snippet,N;O,Bites off more than it can chew; second half leans on classic horror borrowings
+55,Hereditary,https://thefilmstage.com/reviews/sundance-review-hereditary-builds-bone-chilling-tension-before-losing-steam/,The Film Stage,review,en,mixed,snippet,S;N,Builds bone-chilling tension before losing steam
+55,Hereditary,https://vanyaland.com/?p=180087,Vanyaland,review,en,mixed,snippet,N,Strong build but final stretch embarrassingly bad and nearly ruins the film
+55,Hereditary,https://www.gamesradar.com/au/intelligent-emotional-and-terrifying-hereditary-is-near-perfect-horror-with-a-little-more-restraint-it-would-have-been-flawless,GamesRadar+,review,en,positive,snippet,F;N,Intelligent emotional terrifying; near perfect; ending excess its only real flaw
+55,Hereditary,https://whatculture.com/amp/film/15-most-overrated-horror-films-since-2000,WhatCulture,poll_list,en,negative,snippet,N;P,Listed among most overrated horror films since 2000
+55,Hereditary,https://creativescreenwriting.com/hereditary-unsettling-horror-struggles-settle-ending,Creative Screenwriting,review,en,mixed,snippet,N,Unsettling horror that struggles to settle on an ending
+55,Hereditary,https://legacy.prod.metacritic.com/movie/hereditary/user-reviews,Metacritic (user reviews),audience,en,mixed,snippet,N;F,Users split; many praise it while several call the ending disappointing
+55,Hereditary,https://thedailybeast.com/hereditary-does-the-scariest-movie-of-the-year-live-up-to-the-hype,The Daily Beast,review,en,negative,snippet,S;D,Meticulous design and screaming drum up only so-so suspense; fails the hype
+55,Hereditary,https://www.lalibre.be/culture/cinema/heredite-un-film-fantastique-ambitieux-qui-disseque-les-nevroses-familiales-5b3216b855324d3f1301727b,La Libre Belgique,review,fr,positive,snippet,O;N,Ambitious fantastic film that dissects family neuroses
+55,Hereditary,https://www.scifi-universe.com/critiques/9901/heredite,Scifi-Universe,review,fr,positive,snippet,D;P,Impressive mastery and imagination for a debut; worth seeing more than once
+55,Hereditary,https://www.lavenir.net/cnt/DMF20180626_01189658,L'Avenir,review,fr,mixed,snippet,N,Ending falls into a rather banal horror pattern
+55,Hereditary,https://screenrant.com/hereditary-ari-aster-directorial-debut-horror-movie-really-about-family-grief/,Screen Rant,essay,en,positive,snippet,O;N,Demon reads as metaphor for inherited trauma; really a film about family grief
+55,Hereditary,https://cine21.com/news/view/?mag_id=90460,Cine21,review,ko,positive,snippet,O;F,Inherited family horror continuing classic occult cinema into the 21st century
+55,Hereditary,https://www.gqkorea.co.kr/?p=242239,GQ Korea,retrospective,ko,positive,snippet,P;F,Notes critic Lee Dong-jin named it the best horror film of the 21st century
+55,Hereditary,https://timeout.com/london/film/best-horror-films-list,Time Out London,poll_list,en,positive,snippet,P;F,100 best horror films list names it best of the 21st century so far
+55,Hereditary,https://www.bfi.org.uk/sight-and-sound/reviews/film-week-hereditary-paints-diabolical-family-portrait,BFI Sight and Sound,review,en,positive,snippet,C;O,Film of the week; paints a diabolical family portrait
+55,Hereditary,https://www.npr.org/2018/06/07/617873168/hereditary-when-horror-is-dominant-hope-is-recessive,NPR,review,en,positive,snippet,C;F,Collette's grieving mother compared to classic genre performances
+25,Se7en,https://www.jonathanrosenbaum.net/?p=6806,Chicago Reader (Jonathan Rosenbaum),review,en,mixed,snippet,A;O,For all its power remains first and last a stylistic exercise; still rated must-see
+25,Se7en,https://adrianmartinfilmcritic.com/reviews/s/seven.html,Adrian Martin,review,en,positive,snippet,O;F,Its rare refusal of comfort and nihilism make unsettling absorbing viewing
+25,Se7en,https://www.rogerebert.com/reviews/great-movie-seven-1995,RogerEbert.com,retrospective,en,positive,snippet,D;O,Great Movie entry; none of Fincher's films is darker
+25,Se7en,https://www.rottentomatoes.com/m/seven,Rotten Tomatoes,poll_list,en,positive,snippet,P,84% of 156 critics positive
+25,Se7en,https://decine21.com/peliculas/seven-7893,Decine21,review,es,positive,snippet,D;A,Extraordinary; possibly Fincher's best; aesthetic hugely influential on later thrillers
+25,Se7en,https://www.lanacion.com.ar/espectaculos/cine/pecados-capitales-el-thriller-que-jugo-con-el-morbo-le-dio-revancha-a-david-fincher-y-torcio-el-nid10082021,La Nacion,retrospective,es,positive,snippet,N;P,Thriller that played with morbidity; studio nearly cut the ending; huge hit
+25,Se7en,https://www.sensacine.com/peliculas/pelicula-13892/,SensaCine,audience,es,positive,snippet,P,Spanish users average 4.1/5
+25,Se7en,https://www.filmaffinity.com/do/film575149.html,FilmAffinity,audience,es,positive,snippet,N;A,Users call it somber disturbing with a murky intelligent script
+25,Se7en,https://nofilmschool.com/seven-movie-ending-explained,No Film School,essay,en,positive,snippet,N;O,Ending reads as moral defeat where evil wins; Mills becomes Wrath
+25,Se7en,https://news.mongabay.com/2005/04/sevens-failure-to-surmount-mass-culture,Mongabay (essay),essay,en,mixed,snippet,O,Adorno-style reading argues the film fails to surmount the mass culture it critiques
+25,Se7en,https://faroutmagazine.co.uk/revisiting-david-fincher-noir-film-se7en/,Far Out,retrospective,en,positive,snippet,O;A,Neo-noir legacy of moral panic; rain-soaked city as antagonist
+25,Se7en,https://www.scmp.com/lifestyle/entertainment/article/3325810/how-david-finchers-serial-killer-film-seven-still-influential-30-years,South China Morning Post,retrospective,en,positive,snippet,P;O,Still shapes the feel of serial killer films 30 years on
+25,Se7en,https://www.nme.com/features/seven-brad-pitt-morgan-freeman-david-fincher-2759534,NME,retrospective,en,positive,snippet,P;N,Blood bodies and the box changed film and TV forever
+25,Se7en,https://cinephiliabeyond.org/?p=28757,Cinephilia and Beyond,essay,en,positive,snippet,A;D,Rain-drenched somber gut-wrenching thriller that restored Fincher's faith in filmmaking
+25,Se7en,https://www.slashfilm.com/1393703/seven-ending-explained,/Film,essay,en,positive,snippet,N;O,Ending dramatizes the power of evil and the limits of apathy
+54,Get Out,https://time.com/4680563/get-out-movie-review/,TIME,review,en,positive,snippet,D;O,Peele's debut pretty close to a work of genius
+54,Get Out,https://www.bfi.org.uk/sight-and-sound/reviews/get-out-review-surreal-satire-racial-tension,BFI Sight and Sound,review,en,positive,snippet,O,Surreal satire skewering insecurities and injustices of modern America
+54,Get Out,https://www.npr.org/2017/02/23/515781517/get-out-a-terrifically-topical-and-terrifying-satire,NPR,review,en,positive,snippet,O;F,Blisteringly smart horror buoyed by righteous anger about race
+54,Get Out,https://www.hollywoodreporter.com/movies/movie-reviews/get-review-967922/,The Hollywood Reporter,review,en,positive,snippet,S,One of the most satisfying thrillers in several years
+54,Get Out,https://www.slantmagazine.com/film/get-out/,Slant Magazine,review,en,positive,snippet,O,Incisively links liberal-elite racism to old-fashioned white supremacy
+54,Get Out,https://reason.com/2017/02/24/movie-review-get-out/,Reason (Kurt Loder),review,en,positive,snippet,F;P,An instant horror classic
+54,Get Out,https://www.joblo.com/movie-news/the-unpopular-opinion-get-out-359-02,JoBlo,essay,en,mixed,snippet,N,Unpopular opinion: competent but far from a masterpiece; cites a plot hole
+54,Get Out,https://dailydot.com/jordan-peele-get-out-horror-cliches,The Daily Dot,essay,en,mixed,snippet,N;O,Racial dynamics compelling but cannot outrun horror plot cliches
+54,Get Out,https://cornellsun.com/2017/03/18/what-i-got-out-of-get-out,Cornell Daily Sun,review,en,mixed,snippet,F;S,Not very scary and most jokes do not land
+54,Get Out,https://artsatmichigan.umich.edu/seen/2019/11/25/review-get-out-2017/,Arts at Michigan,review,en,mixed,snippet,N;O,Clever take on race but feels like a disjointed string of shorts
+54,Get Out,https://www.dailytargum.com/article/2021/04/wright-joran-peeles-get-out-is-not-it,The Daily Targum,essay,en,negative,snippet,O;P,Argues the film's impact is overblown
+54,Get Out,https://forums.sherdog.com/threads/jordan-peele-most-overrated-director.4293176/post-171242634,Sherdog Forums,audience,en,mixed,snippet,N;D,Forum users debate Peele as overrated; limited writer but respected director
+54,Get Out,https://www.ecartelera.com/peliculas/get-out/critica/19035,eCartelera,review,es,positive,snippet,O;F,Satire as terrifying as it is funny
+54,Get Out,https://www.espinof.com/criticas/dejame-salir-la-negra-invitacion,Espinof,review,es,positive,snippet,O;N,Brilliant mind game of horror sci-fi and comedy; one of the films of the year
+54,Get Out,https://www.publico.es/culturas/racismo-te-mata-miedo.html,Publico,review,es,positive,snippet,O,Horror with devastating social critique of white liberal elite
+54,Get Out,https://www.sensacine.com/peliculas/pelicula-241160/,SensaCine,audience,es,positive,snippet,P,Aggregated rating 4.0/5
+54,Get Out,https://www.lalibre.be/culture/cinema/get-out-noir-c-est-noir-5908548ccd70e8051334f345,La Libre Belgique,review,fr,positive,snippet,O,Small horror film with the makings of a great one; potent metaphor of Black life
+54,Get Out,https://www.slate.fr/story/144945/get-out-film-horreur-comedie-grincante,Slate.fr,essay,fr,positive,snippet,O,Also a biting comedy; critiques post-racial society and fetishization of Black bodies
+54,Get Out,https://link.springer.com/10.1007/978-3-030-31523-8_5,Springer (Pinedo chapter),academic,en,positive,snippet,O,Moral monsters at intersection of racism and horror; sunken place as social death
+54,Get Out,https://apercu.web.unc.edu/?p=715,Apercu (UNC),essay,en,positive,snippet,O,Sunken place as metaphor for marginalization and the prison-industrial complex
+31,The Others,https://www.bfi.org.uk/sight-and-sound/features/it-earns-every-hair-it-stiffens-alejandro-amenabars-others,BFI Sight and Sound,retrospective,en,positive,snippet,F;A;C,Earns every hair it stiffens; devil in details; Kidman's fever-pitch performance
+31,The Others,https://www.rogerebert.com/reviews/the-others-2001,Roger Ebert,review,en,mixed,snippet,S;D,2.5 stars; atmosphere of dread envelops characters too slowly
+31,The Others,https://www.rte.ie/entertainment/movie-reviews/2001/1101/446065-theothers/,RTE,review,en,mixed,snippet,N,Amenabar just fooling you that all will be fine
+31,The Others,https://www.criterion.com/current/posts/8292-the-others-something-in-this-house,The Criterion Collection,essay,en,positive,snippet,O;A,Psychological distillation of gothic-horror elements rooted in Amenabar's childhood fears
+31,The Others,https://www.slantmagazine.com/film/the-others/,Slant Magazine,review,en,positive,snippet,O,Dollhouse thriller that challenges The Sixth Sense on ghostly insecurity
+31,The Others,https://www.fangoria.com/the-others-review/,Fangoria,review,en,positive,snippet,C,Excellent central performance from Kidman
+31,The Others,https://www.metrotimes.com/arts/the-others-2282013/,Metro Times,review,en,negative,snippet,N,Twist painfully apparent early; ending predictable and exploitative
+31,The Others,https://decentfilms.com/reviews/others.html,Decent Films,review,en,positive,snippet,S;A,Gore-trained viewers may find it slow but atmosphere rewards
+31,The Others,https://www.orlandoweekly.com/arts/twist-of-hate-2308430/,Orlando Weekly,review,en,positive,snippet,N,3/4; freaky unforeseen ending is the sharpest twist of the summer
+31,The Others,https://joblo.com/?p=100644,JoBlo,retrospective,en,mixed,snippet,P;N,Test of Time: feels longer than remembered though finale holds up on rewatch
+31,The Others,https://www.tcm.com/articles/1014819/the-others-2001,TCM,retrospective,en,positive,snippet,S;D,Satisfying haunted-house saga avoiding overused shock cuts
+31,The Others,https://www.trakt.tv/movies/the-others-2001/comments,Trakt,audience,en,mixed,snippet,N;S,Users split between really slow obvious twist and one of the best twists
+31,The Others,https://legacy.prod.metacritic.com/movie/the-others/user-reviews,Metacritic (user reviews),audience,en,positive,snippet,P,374 of 422 user ratings positive
+31,The Others,https://www.sensacine.com/peliculas/pelicula-26832/,SensaCine,review,es,positive,snippet,F,3.5/5; surprising solid supernatural horror
+31,The Others,https://www.espinof.com/criticas/los-otros-brillantisimo-castillo-de-naipes,Espinof,review,es,mixed,snippet,S;N,Brilliant house of cards; suspense well resolved but lacks depth and is forgettable
+31,The Others,https://www.espinof.com/criticas/otros-hito-cine-terror-espanol-que-sigue-siendo-mejor-pelicula-alejandro-amenabar-20-anos-despues/amp,Espinof,retrospective,es,positive,snippet,P;D,Landmark of Spanish horror still Amenabar's best film 20 years on
+31,The Others,https://hipertextual.com/2025/01/la-pelicula-de-terror-espanola-que-causo-sensacion-en-2001-y-que-seguramente-no-conoces,Hipertextual,retrospective,es,positive,snippet,N,Final stretch builds a devastating revelation
+31,The Others,https://journals.uco.es/Esferas/article/download/16337/15050/39990,Esferas (Universidad de Cordoba),academic,es,positive,snippet,O,Reads it with The Orphanage as recreation of the Victorian gothic ghost story
+31,The Others,https://www.eyeforfilm.co.uk/review/the-others-film-review-by-angus-wolfe-murray,Eye for Film,review,en,positive,snippet,A;S,Four stars; creates atmosphere of unease beautifully
+31,The Others,https://moriareviews.com/horror/others-2001.htm,Moria Reviews,review,en,positive,snippet,S;A,Great tension from minimal physicality and maximum atmosphere
+31,The Others,https://empireonline.com/movies/reviews/others-review,Empire,review,en,positive,snippet,F;O,Haunting imaginative shocker
+31,The Others,https://uk.news.yahoo.com/death-becomes-her-grace-denial-150000006.html,Yahoo UK,essay,en,positive,snippet,O;C;P,Denial not ghosts drives it; lives on as one of film's best ghost stories
+36,Noroi: The Curse,https://news.yahoo.com/noroi-curse-genuinely-terrifying-hidden-160735097.html,Yahoo,review,en,positive,snippet,F;O,Genuinely terrifying hidden gem framed as polished near-complete documentary
+36,Noroi: The Curse,https://lwlies.com/articles/noroi-the-curse-koji-shiraishi-ending/,Little White Lies,essay,en,positive,snippet,F;O,Found footage horror delivering its biggest scares in broad daylight
+36,Noroi: The Curse,https://vodzilla.co/reviews/shudder-uk-film-review-noroi-the-curse-2005/,VODzilla (Anton Bitel),review,en,positive,snippet,N;C,Narrative scored 8/10 though acting only 5/10
+36,Noroi: The Curse,https://moriareviews.com/horror/noroi-the-curse-2005.htm,Moria Reviews,review,en,mixed,snippet,N,2.5/5; very bitsy plot
+36,Noroi: The Curse,https://scariesthings.com/2020/09/29/roberts-review-noroi-2005/,Scariest Things,review,en,positive,snippet,S;A,4/5; praises pacing and editing
+36,Noroi: The Curse,https://www.rottentomatoes.com/m/noroi_the_curse,Rotten Tomatoes,audience,en,mixed,snippet,S;P,Only 3 critic reviews; audience reviews include complaints it is slow and boring
+36,Noroi: The Curse,https://bloody-disgusting.com/editorials/3609693/shudders-noroi-curse-earn-reputation-scariest-found-footage-horror/,Bloody Disgusting,essay,en,positive,snippet,F;S,Earns reputation as scariest found footage though slow start deters detractors
+36,Noroi: The Curse,https://horrorobsessive.com/2020/10/15/shudders-noroi-the-curse-favors-mounting-dread-over-overt-scares/,Horror Obsessive,review,en,positive,snippet,S;F,Slow-burning story drenched in mounting dread over overt scares
+36,Noroi: The Curse,https://horrornews.net/?p=145817,HorrorNews.net,review,en,positive,snippet,S,Rejects criticism that it is overlong and slow
+36,Noroi: The Curse,https://www.shudder.com/movies/watch/noroi-the-curse/3087140,Shudder (viewer comments),audience,en,mixed,snippet,S;N,Viewer says too little happens for a film over two hours
+36,Noroi: The Curse,https://mydramalist.com/3083-noroi-the-curse/reviews,MyDramaList,audience,en,positive,snippet,P,Users score it 7.4 from about 1000 ratings
+36,Noroi: The Curse,https://screenrant.com/noroi-curse-scariest-found-footage-movie-ever-why/,Screen Rant,essay,en,positive,snippet,F;O,Argues it is the scariest found footage movie ever
+36,Noroi: The Curse,https://revistas.ucm.es/index.php/ECAO/article/download/100159/4564456572404/4564456742368,Revistas UCM,academic,es,positive,snippet,O,Examines Shinto religious elements in cult films Noroi and Shikoku
+36,Noroi: The Curse,https://salford-repository.worktribe.com/OutputFile/1489859,University of Salford repository,academic,en,positive,snippet,O,Thesis chapter on myth and abjection rituals in Noroi
+36,Noroi: The Curse,https://press.moviewalker.jp/news/article/1284052/,MOVIE WALKER PRESS,retrospective,ja,positive,snippet,O;P,Praised for completeness and entertainment; forerunner of the mockumentary boom
+36,Noroi: The Curse,https://realsound.jp/movie/2025/08/post-2127928_2.html,Real Sound,essay,ja,positive,snippet,O;P,Cited by author Sesuji as a creative source for later Kinki horror
+36,Noroi: The Curse,https://filmaffinity.com/en/film841803.html,FilmAffinity,audience,en,mixed,snippet,P,Users average 6.0 from about 1200 votes
+36,Noroi: The Curse,https://kaijuunited.com/2025/11/13/the-dread-of-noroi-the-curse/,Kaiju United,essay,en,positive,snippet,F;S,Essay on the film's accumulating dread
+36,Noroi: The Curse,https://gizmodo.com/we-dare-you-to-watch-these-10-new-international-horror-1848196616/4,Gizmodo,poll_list,en,positive,snippet,F,Included among international horror films readers are dared to watch
