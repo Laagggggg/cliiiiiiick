@@ -1,0 +1,37 @@
+id,title,rank,score,reason
+18,Alien,1,95.0,35-0 in round robin
+21,The Thing,2,93.7,34-1 in round robin
+12,The Texas Chain Saw Massacre,3,91.1,32-3 in round robin; upset win over The Exorcist
+10,The Exorcist,4,91.1,32-3 in round robin; lost head-to-head to The Texas Chain Saw Massacre
+1,Psycho,5,89.9,31-4 in round robin; lost head-to-head to Halloween
+16,Halloween,6,88.6,30-5 in round robin; upset win over Psycho
+14,Jaws,7,87.3,29-6 in round robin; upset win over The Shining
+19,The Shining,8,87.3,29-6 in round robin; lost head-to-head to Jaws
+26,Cure,9,83.4,26-9 in round robin; upset win over The Silence of the Lambs
+24,The Silence of the Lambs,10,83.4,26-9 in round robin; lost head-to-head to Cure
+51,The Wailing,11,82.1,25-10 in round robin; upset win over Rosemary's Baby
+8,Rosemary's Baby,12,82.1,25-10 in round robin; lost head-to-head to The Wailing
+25,Se7en,13,78.3,22-13 in round robin; lost head-to-head to The Vanishing (Spoorloos)
+55,Hereditary,14,78.3,22-13 in round robin
+22,The Vanishing (Spoorloos),15,78.3,22-13 in round robin; upset win over Se7en
+3,The Innocents,16,75.7,20-15 in round robin
+9,Don't Look Now,17,74.4,19-16 in round robin
+69,The Haunting,18,71.9,17-18 in round robin; lost head-to-head to Ringu
+2,Les Diaboliques,19,71.9,17-18 in round robin
+28,Ringu,20,70.6,16-19 in round robin; upset win over The Haunting; lost head-to-head to The Descent (UK cut)
+29,Audition,21,69.3,15-20 in round robin
+35,The Descent (UK cut),22,69.3,15-20 in round robin; upset win over Ringu
+32,Pulse (Kairo),23,65.4,12-23 in round robin; lost head-to-head to REC
+6,Repulsion,24,64.1,11-24 in round robin; lost head-to-head to Misery
+36,Noroi: The Curse,25,62.9,10-25 in round robin; upset win over Invasion of the Body Snatchers
+17,Invasion of the Body Snatchers,26,62.9,10-25 in round robin; lost head-to-head to Noroi: The Curse
+54,Get Out,27,61.6,9-26 in round robin; lost head-to-head to Green Room
+39,REC,28,61.6,9-26 in round robin; upset win over Pulse (Kairo)
+23,Misery,29,60.3,8-27 in round robin; upset win over Repulsion
+48,Green Room,30,59.0,7-28 in round robin; upset win over Get Out
+31,The Others,31,56.4,5-30 in round robin
+38,The Orphanage,32,53.9,3-32 in round robin; lost head-to-head to Under the Shadow
+71,Peeping Tom,33,53.9,3-32 in round robin
+53,Under the Shadow,34,52.6,2-33 in round robin; upset win over The Orphanage
+70,Exhuma,35,51.3,1-34 in round robin; upset win over Lake Mungo
+43,Lake Mungo,36,51.3,1-34 in round robin; lost head-to-head to Exhuma

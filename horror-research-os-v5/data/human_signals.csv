@@ -1,0 +1,37 @@
+film_id,title,tszdt_rank,ss2022_rank,letterboxd_avg,imdb_rating,rt_critics,rt_audience,other_poll,source_urls,notes
+21,The Thing,6,,,8.2,85,92,,https://www.rottentomatoes.com/m/thing;https://www.imdb.com:443/title/tt0084787;https://letterboxd.com/jhillman/list/they-shoot-zombies-dont-they-the-1000-greatest-11/,RT 85% (92 reviews); Popcornmeter 92%; IMDb 8.2 (~498K votes); TSZDT rank from 2026 (11th ed.) Letterboxd mirror (2025 ed. had #7) - search snippet only
+18,Alien,7,,,8.5,93,94,,https://rottentomatoes.com/m/alien;https://www.imdb.com:443/title/tt0078748;https://4kfilmdb.com/?p=21298;https://letterboxd.com/jhillman/list/they-shoot-zombies-dont-they-the-1000-greatest-11/,RT 93%/94% via aggregator snippets (RT page itself did not show scores); IMDb 8.5; TSZDT rank from 2026 Letterboxd mirror (2025 ed. had #6)
+14,Jaws,,,,8.1,97,91,,https://rottentomatoes.com/m/jaws;https://www.imdb.com:443/title/tt0073195,RT 97% (178 reviews); Popcornmeter 91% (250K+ ratings) - another snapshot showed 98% verified; IMDb 8.1 (694K)
+3,The Innocents,,,,7.9,95,86,,https://rottentomatoes.com/m/1099622-innocents;https://pages.cs.wisc.edu/~wcai/784files/imdb_Repository/imdb_006076.html;https://hellhorror.com/movies/the-innocents-movie-1087.html,RT 95% (57 reviews); Popcornmeter 86%; IMDb 7.9 from undated archived IMDb snapshot - third-party sites show 7.7 (approximate)
+1,Psycho,4,31,,8.5,97,95,,https://rottentomatoes.com/m/psycho;https://www.imdb.com:443/title/tt0054215;https://letterboxd.com/jhillman/list/they-shoot-zombies-dont-they-the-1000-greatest-11/;https://100films.co.uk/2022/12/02/sight-and-sound-100-greatest-films-2022/;https://www.indiewire.com/features/general/sight-and-sound-best-films-of-all-time-poll-2022-results-1234786615/,RT 97% (118 reviews); Popcornmeter 95%; IMDb 8.5 (752K); S&S 2022 rank conflicting in snippets: 31= (100films.co.uk/moviechat) vs 34 (IndieWire/Letterboxd snippet) - verify; TSZDT from 2026 Letterboxd mirror (2024 ed. #3)
+51,The Wailing,,,,7.4,99,,,https://www.rottentomatoes.com/m/the_wailing;https://en.wikipedia.com/wiki/The_Wailing_(2016_film);https://simkl.com/movies/420962/the-wailing/memos/;https://playpilot.net/ie/movie/the-wailing-2016,RT 99% (82-87 reviews); audience score not confirmed; IMDb 7.4 via third-party mirrors (Simkl/PlayPilot) not IMDb itself
+22,The Vanishing (Spoorloos),,,,7.8,96,,,https://tv.apple.com/us/movie/the-vanishing/umc.cmc.3awixeywr49q4mn9jqdcorkuh;https://www.wikiwand.com/en/articles/Spoorloos;https://pages.cs.wisc.edu/~wcai/784files/imdb_Repository/imdb_007455.html,RT 96% (50-51 reviews) via Apple TV RT listing + Wikipedia mirror; an RT editorial gallery shows 100% (older); IMDb 7.8 from undated cached IMDb page (approximate); no audience score found
+55,Hereditary,,,,,90,72,,https://www.rottentomatoes.com/m/hereditary,RT 90% (385 reviews); Popcornmeter 71-72% across snapshots; IMDb user rating not found; CinemaScore D+
+8,Rosemary's Baby,,,,8.0,97,87,,https://rottentomatoes.com/m/rosemarys_baby;https://www.imdb.com:443/title/tt0063522,RT 97% (88 reviews; editorial gallery older 99%); Popcornmeter 87%; IMDb 8.0 (248K)
+24,The Silence of the Lambs,,,,8.6,95,,,https://www.rottentomatoes.com/m/silence_of_the_lambs;https://www.imdb.com:443/title/tt0102926,RT 95% (~161 reviews); audience % not shown in results; IMDb 8.6 (1.6M)
+19,The Shining,2,,,8.4,84,,,https://tv.apple.com/cy/movie/the-shining/umc.cmc.be3gn94hs3l9fjvg34ex9sy1;https://editorial.rottentomatoes.com/gallery/24-worst-hotels-of-movies-and-television/aa;https://www.imdb.com:443/title/tt0081505;https://letterboxd.com/jhillman/list/they-shoot-zombies-dont-they-the-1000-greatest-11/,RT conflicting: 84% (Apple TV RT listing 113 reviews) vs 91% (RT editorial gallery); audience % not found; IMDb 8.4 (1.2M); TSZDT #2 in 2024/2025/2026 eds per mirrors
+10,The Exorcist,1,,,8.1,78,,,https://tv.apple.com/movie/umc.cmc.4gtv6f0u6prw2hg0v988mof2q;https://editorial.rottentomatoes.com/gallery/24-most-innovative-horror-movies-ever/the-exorcist-linda-blair-1973-c-warner-bros-courtesy-everett-collection;https://icheckmovies.com/movies/the+exorcist/;https://letterboxd.com/jhillman/list/they-shoot-zombies-dont-they-the-1000-greatest-11/,RT conflicting: 78% (Apple TV RT listing 178 reviews) vs 86% (RT editorial galleries) vs 83% (Business Insider); RT audience not found (87% seen only on MovieTickets); IMDb 8.1 via iCheckMovies (older IMDb snapshot 8.0); TSZDT #1 all recent editions per mirrors
+26,Cure,,,,,,,,,not searched: shared web-search budget exhausted (200/turn) before reaching this film
+25,Se7en,,,,,,,,,not searched: shared web-search budget exhausted (200/turn) before reaching this film
+9,Don't Look Now,,,,,,,,,not searched: shared web-search budget exhausted (200/turn) before reaching this film
+35,The Descent (UK cut),,,,,,,,,not searched: shared web-search budget exhausted (200/turn) before reaching this film
+12,The Texas Chain Saw Massacre,,,,,,,,,not searched: shared web-search budget exhausted (200/turn) before reaching this film
+2,Les Diaboliques,,,,,,,,,not searched: shared web-search budget exhausted (200/turn) before reaching this film
+17,Invasion of the Body Snatchers,,,,,,,,,not searched: shared web-search budget exhausted (200/turn) before reaching this film
+54,Get Out,,,,,,,,,not searched: shared web-search budget exhausted (200/turn) before reaching this film
+28,Ringu,,,,,,,,,not searched: shared web-search budget exhausted (200/turn) before reaching this film
+53,Under the Shadow,,,,,,,,,not searched: shared web-search budget exhausted (200/turn) before reaching this film
+16,Halloween,,,,,,,,,not searched: shared web-search budget exhausted (200/turn) before reaching this film
+38,The Orphanage,,,,,,,,,not searched: shared web-search budget exhausted (200/turn) before reaching this film
+23,Misery,,,,,,,,,not searched: shared web-search budget exhausted (200/turn) before reaching this film
+31,The Others,,,,,,,,,not searched: shared web-search budget exhausted (200/turn) before reaching this film
+29,Audition,,,,,,,,,not searched: shared web-search budget exhausted (200/turn) before reaching this film
+39,REC,,,,,,,,,not searched: shared web-search budget exhausted (200/turn) before reaching this film
+6,Repulsion,,,,,,,,,not searched: shared web-search budget exhausted (200/turn) before reaching this film
+48,Green Room,,,,,,,,,not searched: shared web-search budget exhausted (200/turn) before reaching this film
+32,Pulse (Kairo),,,,,,,,,not searched: shared web-search budget exhausted (200/turn) before reaching this film
+36,Noroi: The Curse,,,,,,,,,not searched: shared web-search budget exhausted (200/turn) before reaching this film
+43,Lake Mungo,,,,,,,,,not searched: shared web-search budget exhausted (200/turn) before reaching this film
+69,The Haunting,,,,,,,,,not searched: shared web-search budget exhausted (200/turn) before reaching this film
+70,Exhuma,,,,,,,,,not searched: shared web-search budget exhausted (200/turn) before reaching this film
+71,Peeping Tom,,,,,,,,,not searched: shared web-search budget exhausted (200/turn) before reaching this film
